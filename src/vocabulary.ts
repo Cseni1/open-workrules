@@ -233,9 +233,11 @@ export const ruleTypes = {
       unit: z.enum(['weeks', 'days']),
       cap_days: z.number().min(0).optional(),
       irregular_hours_accrual_percent: z.number().min(0).max(100).optional(),
+      /** Irregular-hours workers may be paid holiday with each payslip instead of accruing leave. */
+      rolled_up_holiday_pay: z.boolean().optional(),
     }),
     key: [],
-    merge: { amount: 'max', unit: 'replace', cap_days: 'max', irregular_hours_accrual_percent: 'max' },
+    merge: { amount: 'max', unit: 'replace', cap_days: 'max', irregular_hours_accrual_percent: 'max', rolled_up_holiday_pay: 'replace' },
     describe: (p) =>
       `${p.amount} ${p.unit} paid leave a year` +
       (p.cap_days ? ` (capped at ${p.cap_days} days)` : '') +

@@ -49,7 +49,7 @@ rules:
     note: Night window may be 23:00–07:00 if the contract says so. Hotels and catering have limited exceptions.
 
   - rule: annual_leave
-    params: { amount: 5.6, unit: weeks, cap_days: 28, irregular_hours_accrual_percent: 12.07 }
+    params: { amount: 5.6, unit: weeks, cap_days: 28, irregular_hours_accrual_percent: 12.07, rolled_up_holiday_pay: true }
     effective_from: "2024-04-01"
     source: https://www.gov.uk/holiday-entitlement-rights
     note: 12.07% accrual applies to irregular-hours and part-year workers for leave years starting on or after 1 April 2024. Bank holidays may count towards the 5.6 weeks.
