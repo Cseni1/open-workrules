@@ -9,7 +9,13 @@
     "./load": "./src/load.ts",
     "./templates/*": "./templates/*"
   },
-  "files": ["src", "templates", "LICENSE", "LICENSE-DATA.md", "DISCLAIMER.md"],
+  "files": [
+    "src",
+    "templates",
+    "LICENSE",
+    "LICENSE-DATA.md",
+    "DISCLAIMER.md"
+  ],
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
@@ -22,5 +28,6 @@
     "@types/node": "^24.0.0",
     "typescript": "^5.9.0",
     "vitest": "^3.2.0"
-  }
+  },
+  "packageManager": "pnpm@12.18.0"
 }
