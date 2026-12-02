@@ -274,6 +274,47 @@ export const ruleTypes = {
       (p.written_policy_required ? ', written policy required' : '') +
       (p.record_years ? `, records kept ${p.record_years} years` : ''),
   }),
+
+  /** Employment Rights Act 2025 s.2 (ERA 1996 Part 2A): reasonable notice of shifts. The period is set by
+   *  regulations not yet made (https://www.legislation.gov.uk/ukpga/2025/36/section/2); employers may set their own. */
+  shift_notice: rule({
+    id: 'shift_notice',
+    title: 'Notice of shifts',
+    params: z.object({ min_notice_hours: hours }),
+    key: [],
+    merge: { min_notice_hours: 'max' },
+    describe: (p) => `Tell staff about a shift, or a change to it, at least ${p.min_notice_hours} hours before it starts`,
+  }),
+
+  /** Employment Rights Act 2025 s.3: payment for shifts cancelled, moved or curtailed at short notice. The window and
+   *  amount are set by regulations (window capped at 7 days, amount at the pay lost), not yet made:
+   *  https://www.legislation.gov.uk/ukpga/2025/36/section/3 */
+  short_notice_cancellation_pay: rule({
+    id: 'short_notice_cancellation_pay',
+    title: 'Pay for shifts cancelled at short notice',
+    params: z.object({ notice_hours: hours, pay_percent: z.number().min(0).max(100) }),
+    key: [],
+    merge: { notice_hours: 'max', pay_percent: 'max' },
+    describe: (p) =>
+      `A shift cancelled, moved or cut short less than ${p.notice_hours} hours before it starts: pay ${p.pay_percent}% of the hours lost`,
+  }),
+
+  /** Employment Rights Act 2025 s.1: offers of guaranteed hours to low- and zero-hours workers, reflecting the hours
+   *  worked over a reference period. Threshold and period are set by regulations not yet made:
+   *  https://www.legislation.gov.uk/ukpga/2025/36/section/1 */
+  guaranteed_hours_offer: rule({
+    id: 'guaranteed_hours_offer',
+    title: 'Guaranteed hours offers',
+    params: z.object({
+      /** Contracted weekly hours at or below which the right applies (0 = zero-hours only). */
+      max_contracted_weekly_hours: hours,
+      reference_weeks: z.number().int().min(1).max(52),
+    }),
+    key: [],
+    merge: { max_contracted_weekly_hours: 'max', reference_weeks: 'replace' },
+    describe: (p) =>
+      `Staff contracted for ${p.max_contracted_weekly_hours} hours a week or fewer: offer guaranteed hours that reflect the hours worked over the last ${p.reference_weeks} weeks`,
+  }),
 } as const
 
 export type RuleTypeId = keyof typeof ruleTypes

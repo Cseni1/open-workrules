@@ -62,3 +62,23 @@ describe('resolve', () => {
     expect(r[0]?.params.opt_out_allowed).toBe(false)
   })
 })
+
+describe('Employment Rights Act 2025 rule types', () => {
+  it('exist in the vocabulary but have no GB numbers until regulations set them', () => {
+    const gb = templates.get('gb')
+    const era = ['shift_notice', 'short_notice_cancellation_pay', 'guaranteed_hours_offer']
+    expect(gb?.rules.filter((r) => era.includes(r.rule))).toEqual([])
+    expect(gb?.not_modelled.filter((n) => n.includes('Employment Rights Act 2025')).length).toBeGreaterThanOrEqual(3)
+  })
+
+  it('an employer can add them as their own rules; the stricter one wins', () => {
+    const r = resolve(
+      [
+        { name: 'a', rules: [{ rule: 'short_notice_cancellation_pay', params: { notice_hours: 48, pay_percent: 50 }, kind: 'business_choice' }] },
+        { name: 'b', rules: [{ rule: 'short_notice_cancellation_pay', params: { notice_hours: 24, pay_percent: 100 }, kind: 'business_choice' }] },
+      ],
+      '2026-12-01',
+    )
+    expect(r[0]?.params).toEqual({ notice_hours: 48, pay_percent: 100 })
+  })
+})

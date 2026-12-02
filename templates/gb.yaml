@@ -96,5 +96,14 @@ rules:
 
 not_modelled:
   - No statutory overtime or Sunday/night/bank-holiday premium. These come from contracts; add them as your own rules.
-  - Employment Rights Act 2025 (guaranteed hours offers, shift notice, cancellation payments) — commencement dates pending.
-  - Statutory Sick Pay and family leave pay are payroll matters, handled by your payroll provider.
+  # Employment Rights Act 2025 (https://www.legislation.gov.uk/ukpga/2025/36). Status checked 2026-12-03 against
+  # GOV.UK's timeline (updated 2 Dec 2026): https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update
+  # The vocabulary has shift_notice, short_notice_cancellation_pay and guaranteed_hours_offer; they get GB entries here
+  # once regulations set the numbers. An employer can add them now as their own rules.
+  - "Employment Rights Act 2025: right to reasonable notice of shifts (s.2) — not in force; no commencement date. The notice period is to be set in regulations not yet made; timing 'will be updated following the consultation process'. Consultation closed 25 Aug 2026, response awaited: https://www.gov.uk/government/consultations/make-work-pay-ending-one-sided-flexibility-reforms-of-zero-hours-and-similar-contracts"
+  - "Employment Rights Act 2025: payment for shifts cancelled, moved or curtailed at short notice (s.3) — not in force for workers (commenced 6 Jan 2026 only for specified purposes, S.I. 2026/3). The short-notice period (at most 7 days) and the amount (at most the pay lost) are to be set in regulations not yet made: https://www.legislation.gov.uk/ukpga/2025/36/section/3"
+  - "Employment Rights Act 2025: guaranteed hours offers for zero- and low-hours workers (s.1) — not in force; no commencement date. The low-hours threshold and reference period (\"expected to be 12 weeks\", not final: https://www.gov.uk/government/publications/employer-bulletin-june-2026/june-2026-issue-of-the-employer-bulletin) are to be set in regulations: https://www.legislation.gov.uk/ukpga/2025/36/section/1"
+  - "Employment Rights Act 2025: strengthened tipping law (consult staff on the tips policy, review it every 3 years) takes effect 1 Jan 2027; not checked beyond tips_policy."
+  - "Employment Rights Act 2025: bereavement leave (incl. pregnancy loss) from April 2027 (date in regulations); a leave type, not a rota rule."
+  - "Statutory Sick Pay (from the first day of sickness and with no Lower Earnings Limit since 6 Apr 2026) and family leave pay are payroll matters, handled by your payroll provider."
+  - "Unfair dismissal (6-month qualifying period from 1 Jan 2027), fire and rehire (March 2027) and other dismissal rules are not rota rules."
