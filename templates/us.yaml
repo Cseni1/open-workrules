@@ -1,0 +1,39 @@
+# United States, federal layer (Fair Labor Standards Act). States and cities add to this.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us
+name: United States (federal)
+parent: null
+jurisdiction: { country: US }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US }
+person_fields: [i9_completed_on, exempt_status]
+rules:
+  - rule: overtime
+    params: { basis: weekly, after_hours: 40, multiplier: 1.5 }
+    effective_from: "1938-10-24"
+    source: https://www.dol.gov/agencies/whd/overtime
+    note: Non-exempt employees only.
+
+  - rule: min_wage
+    params: { amount: 7.25, currency: USD, min_age: 0 }
+    effective_from: "2009-07-24"
+    source: https://www.dol.gov/agencies/whd/minimum-wage
+    note: Where state or local minimum wage is higher, the higher rate applies.
+
+  - rule: minor_restrictions
+    params:
+      under_age: 16
+      max_daily_hours: 8
+      max_weekly_hours: 40
+      no_work_from: "19:00"
+      no_work_until: "07:00"
+    effective_from: "1938-10-24"
+    source: https://www.dol.gov/agencies/whd/child-labor/hours
+    note: Values shown are for non-school days/weeks. School days are limited to 3 hours and school weeks to 18 hours; from June 1 to Labor Day work may run until 21:00.
+
+not_modelled:
+  - No federal meal or rest break requirement; check your state.
+  - School-day hour limits for 14–15 year olds (needs a school calendar).
+  - Exempt / non-exempt classification.

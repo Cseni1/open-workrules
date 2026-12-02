@@ -1,0 +1,65 @@
+# California. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ca
+name: California
+parent: us
+jurisdiction: { country: US, subdivision: CA }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: CA }
+person_fields: []
+rules:
+  - rule: overtime
+    params: { basis: daily, after_hours: 8, multiplier: 1.5 }
+    source: https://www.dir.ca.gov/dlse/faq_overtime.htm
+  - rule: overtime
+    params: { basis: daily, after_hours: 12, multiplier: 2 }
+    source: https://www.dir.ca.gov/dlse/faq_overtime.htm
+  - rule: overtime
+    params: { basis: seventh_consecutive_day, after_hours: 0, multiplier: 1.5 }
+    source: https://www.dir.ca.gov/dlse/faq_overtime.htm
+    note: First 8 hours on the 7th consecutive day of the workweek.
+  - rule: overtime
+    params: { basis: seventh_consecutive_day, after_hours: 8, multiplier: 2 }
+    source: https://www.dir.ca.gov/dlse/faq_overtime.htm
+
+  - rule: break_required
+    params: { after_hours: 5, minutes: 30, paid: false }
+    source: https://www.dir.ca.gov/dlse/faq_mealperiods.htm
+    note: Must start before the end of the 5th hour. May be waived by mutual consent if the shift is 6 hours or less.
+  - rule: break_required
+    params: { after_hours: 10, minutes: 30, paid: false }
+    source: https://www.dir.ca.gov/dlse/faq_mealperiods.htm
+    note: Second meal period. May be waived if the shift is 12 hours or less and the first was not waived.
+
+  - rule: paid_rest_breaks
+    params: { minutes: 10, per_hours: 4, min_shift_hours: 3.5 }
+    source: https://www.dir.ca.gov/dlse/faq_restperiods.htm
+    note: 10 minutes per 4 hours "or major fraction thereof".
+
+  - rule: min_wage
+    params: { amount: 16.90, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://www.dir.ca.gov/dlse/faq_minimumwage.htm
+    note: Many cities (e.g. San Francisco, Los Angeles) set higher local minimums.
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
+    effective_from: "2024-01-01"
+    source: https://www.dir.ca.gov/dlse/Paid_Sick_Leave.htm
+
+  - rule: minor_restrictions
+    params:
+      under_age: 18
+      max_daily_hours: 8
+      max_weekly_hours: 48
+      no_work_from: "22:00"
+      no_work_until: "05:00"
+    source: https://www.dir.ca.gov/dlse/dlse-cl.htm
+    note: For 16–17 year olds on non-school days. School days are limited to 4 hours and school weeks to 28 hours. May work until 00:30 before a non-school day.
+
+not_modelled:
+  - Reporting time pay and split-shift premium.
+  - Meal and rest break premium pay (1 extra hour) when a break is missed.
+  - City ordinances (e.g. San Francisco predictive scheduling) — add a city template.

@@ -1,0 +1,30 @@
+# Generic starting point for places with no template yet.
+# NOT based on any country's law. Common, worker-friendly defaults an employer can edit.
+id: generic
+name: Generic starting point
+parent: null
+jurisdiction: {}
+status: draft
+reviewed_on: null
+person_fields: []
+rules:
+  - rule: max_shift_length
+    kind: common_default
+    params: { hours: 12 }
+  - rule: min_rest_between_shifts
+    kind: common_default
+    params: { hours: 11 }
+  - rule: weekly_rest
+    kind: common_default
+    params: { hours: 24, per_days: 7 }
+  - rule: break_required
+    kind: common_default
+    params: { after_hours: 6, minutes: 20, paid: false }
+  - rule: max_weekly_hours
+    kind: common_default
+    params: { hours: 48 }
+  - rule: minor_restrictions
+    kind: common_default
+    params: { under_age: 18, max_daily_hours: 8, max_weekly_hours: 40, no_work_from: "22:00", no_work_until: "06:00" }
+not_modelled:
+  - Local law has not been checked. Ask a local adviser or upload your policies.

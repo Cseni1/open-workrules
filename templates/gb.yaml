@@ -1,0 +1,84 @@
+# United Kingdom. Working Time Regulations 1998 (Northern Ireland has its own, largely equivalent, 2016 Regulations).
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: gb
+name: United Kingdom
+parent: null
+jurisdiction: { country: GB }
+status: draft
+reviewed_on: null
+currency: GBP
+holidays: { provider: python-holidays, country: GB }   # sites pick ENG / WLS / SCT / NIR
+person_fields: [national_insurance_number, right_to_work_expiry, wtr_opt_out_signed_on]
+rules:
+  - rule: max_average_weekly_hours
+    params: { hours: 48, reference_weeks: 17, opt_out_allowed: true }
+    effective_from: "1998-10-01"
+    source: https://www.legislation.gov.uk/uksi/1998/1833/regulation/4
+    note: Opt-out must be in writing and voluntary. Under-18s cannot opt out.
+
+  - rule: min_rest_between_shifts
+    params: { hours: 11 }
+    effective_from: "1998-10-01"
+    source: https://www.legislation.gov.uk/uksi/1998/1833/regulation/10
+
+  - rule: weekly_rest
+    params: { hours: 24, per_days: 7 }
+    effective_from: "1998-10-01"
+    source: https://www.legislation.gov.uk/uksi/1998/1833/regulation/11
+    note: Employer may instead give 48 hours in every 14 days.
+
+  - rule: break_required
+    params: { after_hours: 6, minutes: 20, paid: false }
+    effective_from: "1998-10-01"
+    source: https://www.legislation.gov.uk/uksi/1998/1833/regulation/12
+    note: Uninterrupted, taken during the shift (not at the start or end).
+
+  - rule: minor_restrictions
+    params:
+      under_age: 18
+      max_daily_hours: 8
+      max_weekly_hours: 40
+      min_daily_rest_hours: 12
+      min_weekly_rest_hours: 48
+      break_after_hours: 4.5
+      break_minutes: 30
+      no_work_from: "22:00"
+      no_work_until: "06:00"
+    effective_from: "1998-10-01"
+    source: https://www.gov.uk/employing-young-people
+    note: Night window may be 23:00–07:00 if the contract says so. Hotels and catering have limited exceptions.
+
+  - rule: annual_leave
+    params: { amount: 5.6, unit: weeks, cap_days: 28, irregular_hours_accrual_percent: 12.07 }
+    effective_from: "2024-04-01"
+    source: https://www.gov.uk/holiday-entitlement-rights
+    note: 12.07% accrual applies to irregular-hours and part-year workers for leave years starting on or after 1 April 2024. Bank holidays may count towards the 5.6 weeks.
+
+  - rule: min_wage
+    params: { amount: 12.71, currency: GBP, min_age: 21 }
+    effective_from: "2026-04-01"
+    source: https://www.gov.uk/national-minimum-wage-rates
+  - rule: min_wage
+    params: { amount: 10.85, currency: GBP, min_age: 18 }
+    effective_from: "2026-04-01"
+    source: https://www.gov.uk/national-minimum-wage-rates
+  - rule: min_wage
+    params: { amount: 8.00, currency: GBP, min_age: 16 }
+    effective_from: "2026-04-01"
+    source: https://www.gov.uk/national-minimum-wage-rates
+  - rule: min_wage
+    params: { amount: 8.00, currency: GBP, min_age: 0, apprentice: true }
+    effective_from: "2026-04-01"
+    source: https://www.gov.uk/national-minimum-wage-rates
+    note: Apprentice rate applies to under-19s or apprentices in their first year.
+
+  - rule: tips_policy
+    params: { pass_to_workers_percent: 100, written_policy_required: true, record_years: 3 }
+    effective_from: "2024-10-01"
+    source: https://www.gov.uk/government/publications/distributing-tips-fairly-statutory-code-of-practice
+    note: Employment (Allocation of Tips) Act 2023. Tips must be shared fairly and paid by the end of the following month.
+
+not_modelled:
+  - No statutory overtime or Sunday/night/bank-holiday premium. These come from contracts; add them as your own rules.
+  - Employment Rights Act 2025 (guaranteed hours offers, shift notice, cancellation payments) — commencement dates pending.
+  - Statutory Sick Pay and family leave pay are payroll matters, handled by your payroll provider.

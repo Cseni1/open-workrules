@@ -1,0 +1,26 @@
+{
+  "name": "@open-workrules/core",
+  "version": "0.1.0",
+  "description": "Open, jurisdiction-neutral vocabulary and community templates for workplace scheduling rules (working time, breaks, overtime, minimum wage). Not legal advice.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./load": "./src/load.ts",
+    "./templates/*": "./templates/*"
+  },
+  "files": ["src", "templates", "LICENSE", "LICENSE-DATA.md", "DISCLAIMER.md"],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "yaml": "^2.8.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
