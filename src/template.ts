@@ -42,7 +42,13 @@ export const templateSchema = z.object({
   reviewers: z.array(z.string()).default([]),
   currency: z.string().length(3).optional(),
   holidays: z
-    .object({ provider: z.literal('python-holidays'), country: z.string(), subdivision: z.string().optional() })
+    .object({
+      provider: z.literal('python-holidays'),
+      country: z.string(),
+      subdivision: z.string().optional(),
+      /** The government's own list, when there is one; preferred over the provider. */
+      official_source: z.string().url().optional(),
+    })
     .optional(),
   /** Employee fields an employer in this place usually records. Suggestions only. */
   person_fields: z.array(z.string()).default([]),

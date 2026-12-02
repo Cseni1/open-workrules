@@ -7,7 +7,7 @@ jurisdiction: { country: GB }
 status: draft
 reviewed_on: null
 currency: GBP
-holidays: { provider: python-holidays, country: GB }   # sites pick ENG / WLS / SCT / NIR
+holidays: { provider: python-holidays, country: GB, official_source: "https://www.gov.uk/bank-holidays.json" }   # sites pick England and Wales / Scotland / Northern Ireland
 person_fields: [national_insurance_number, right_to_work_expiry, wtr_opt_out_signed_on]
 rules:
   - rule: max_average_weekly_hours
