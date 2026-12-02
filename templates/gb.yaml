@@ -71,6 +71,22 @@ rules:
     effective_from: "2026-04-01"
     source: https://www.gov.uk/national-minimum-wage-rates
     note: Apprentice rate applies to under-19s or apprentices in their first year.
+  - rule: min_wage
+    params: { amount: 13.21, currency: GBP, min_age: 21 }
+    effective_from: "2027-04-01"
+    source: https://www.gov.uk/national-minimum-wage-rates
+  - rule: min_wage
+    params: { amount: 11.27, currency: GBP, min_age: 18 }
+    effective_from: "2027-04-01"
+    source: https://www.gov.uk/national-minimum-wage-rates
+  - rule: min_wage
+    params: { amount: 8.31, currency: GBP, min_age: 16 }
+    effective_from: "2027-04-01"
+    source: https://www.gov.uk/national-minimum-wage-rates
+  - rule: min_wage
+    params: { amount: 8.31, currency: GBP, min_age: 0, apprentice: true }
+    effective_from: "2027-04-01"
+    source: https://www.gov.uk/national-minimum-wage-rates
 
   - rule: tips_policy
     params: { pass_to_workers_percent: 100, written_policy_required: true, record_years: 3 }
