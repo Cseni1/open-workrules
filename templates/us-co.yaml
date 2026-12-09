@@ -1,0 +1,49 @@
+# Colorado. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-co
+name: Colorado
+parent: us
+jurisdiction: { country: US, subdivision: CO }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: CO }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 15.16, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://cdle.colorado.gov/dlss/labor-laws-by-topic/wage-and-hour-laws-including-paid-sick-leave
+    note: Denver, Edgewater and unincorporated Boulder County set higher local minimums.
+  - rule: min_wage
+    params: { amount: 15.71, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://cdle.colorado.gov/dlss/labor-laws-by-topic/wage-and-hour-laws-including-paid-sick-leave
+    note: Announced by the Colorado Department of Labor and Employment on 13 August 2026.
+
+  - rule: overtime
+    params: { basis: daily, after_hours: 12, multiplier: 1.5 }
+    source: https://cdle.colorado.gov/sites/cdle/files/7%20CCR%201103-1%20COMPS%20Order%20%2338%20%5Baccessible%5D.pdf
+    note: COMPS Order. Overtime after 40 hours a week, 12 hours a day or 12 consecutive hours, whichever pays more.
+
+  - rule: break_required
+    params: { after_hours: 5, minutes: 30, paid: false }
+    source: https://cdle.colorado.gov/sites/cdle/files/7%20CCR%201103-1%20COMPS%20Order%20%2338%20%5Baccessible%5D.pdf
+    note: Uninterrupted, duty-free meal period for shifts over 5 hours. If work makes this impractical the worker eats on duty and the time is paid.
+
+  - rule: paid_rest_breaks
+    params: { minutes: 10, per_hours: 4, min_shift_hours: 2 }
+    source: https://cdle.colorado.gov/sites/cdle/files/7%20CCR%201103-1%20COMPS%20Order%20%2338%20%5Baccessible%5D.pdf
+    note: 10 minutes per 4 hours "or major fractions thereof". The 2-hour threshold is the usual reading of "major fraction"; confirm on review.
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 48 }
+    source: https://cdle.colorado.gov/dlss/labor-laws-by-topic/wage-and-hour-laws-including-paid-sick-leave
+    note: Healthy Families and Workplaces Act. Up to 48 hours a year; unused leave carries over up to 48 hours.
+
+not_modelled:
+  - "Tipped workers (cash wage 12.14 in 2026, 12.69 in 2027)."
+  - "Local minimum wages (Denver, Edgewater, Boulder County and others)."
+  - "Overtime after 12 consecutive hours, even across days."
+  - "Agricultural overtime thresholds."
+  - "Not yet confirmed: Colorado limits for 16-17 year olds."
+  - "State paid family and medical leave (FAMLI)."

@@ -1,0 +1,30 @@
+# New York. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ny
+name: New York
+parent: us
+jurisdiction: { country: US, subdivision: NY }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: NY }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 16.00, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://www.nysenate.gov/legislation/laws/LAB/652
+    note: Rest of the state. New York City, Nassau, Suffolk and Westchester are 17.00; see the New York City template and not_modelled below.
+  - rule: min_wage
+    params: { amount: 16.00, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://dol.ny.gov/minimum-wage-0
+    note: Rest of the state; the labour department says the rate stays the same on 1 Jan 2027.
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
+    source: https://www.ny.gov/programs/new-york-paid-sick-leave
+    note: Up to 40 hours a year for employers with 5 to 99 employees; 56 hours for 100 or more. Paid except at employers with 4 or fewer employees and net income of 1 million or less.
+not_modelled:
+  - "Higher minimum wage in New York City, Nassau, Suffolk and Westchester: 17.00 in 2026 and 17.00 from 1 Jan 2027 (labour department). Only the New York City template carries it; Long Island and Westchester employers must set it as their own rule."
+  - Tipped and other minimum wage orders, and home care aide rate (19.00 rest of state, 20.00 downstate from 1 Jan 2027).
+  - "Meal periods (Labor Law 162): 30 minutes between 11:00 and 14:00 for shifts over 6 hours spanning that time, an extra 20 minutes between 17:00 and 19:00 for long shifts, 45 minutes for shifts starting between 13:00 and 06:00. Depends on shift timing, not modelled."
+  - Paid annual leave, family leave, and minors' hours.

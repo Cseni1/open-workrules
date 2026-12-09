@@ -1,0 +1,42 @@
+# Chicago. Adds to the Illinois template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-il-chicago
+name: Chicago
+parent: us-il
+jurisdiction: { country: US, subdivision: IL, city: Chicago }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: IL }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 17.05, currency: USD, min_age: 18 }
+    effective_from: "2026-07-01"
+    source: https://www.chicago.gov/city/en/depts/bacp/supp_info/minimumwageinformation.html
+    note: Employers with 4 or more employees. Adjusted each 1 July by CPI or 2.5%, whichever is lower; the 1 July 2027 rate is not yet published. One city page shows $17.02; the BACP figure is used.
+
+  - rule: shift_notice
+    params: { min_notice_hours: 336 }
+    source: https://www.chicago.gov/city/en/depts/bacp/supp_info/fairworkweek.html
+    note: Fair Workweek Ordinance (MCC 6-110). 14 calendar days of advance schedule notice. Covers 7 industries (building services, healthcare, hotels, manufacturing, restaurants, retail, warehouse services), employers with 100+ employees globally (restaurants 250+ employees and 30+ locations), and employees earning up to $33.85 an hour or $64,945.55 a year.
+  - rule: short_notice_cancellation_pay
+    params: { notice_hours: 24, pay_percent: 50 }
+    source: https://www.chicago.gov/content/dam/city/depts/bacp/OSL/faqfairworkweek2025finalv3.2.pdf
+    note: Cancelled shift or hours cut with less than 24 hours notice, at least 50% of the pay for the lost hours. Same coverage as the shift notice rule. The May 2026 rules update restructures this; not confirmed in force.
+  - rule: min_rest_between_shifts
+    params: { hours: 10 }
+    source: https://www.chicago.gov/city/en/depts/bacp/supp_info/fairworkweek.html
+    note: Right to decline work less than 10 hours after the previous shift; an employee who agrees is paid 1.25 times their rate for those hours. Covered employers and employees only.
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 35, annual_minimum_hours: 40 }
+    effective_from: "2024-07-01"
+    source: https://311.chicago.gov/s/article/Paid-Leave-and-Paid-Sick-Leave-Knowledge
+    note: Chicago Paid Leave and Paid Sick and Safe Leave Ordinance. For employees working 80+ hours in 120 days in Chicago. This is the sick leave bank; see not_modelled for paid leave.
+
+not_modelled:
+  - Predictability pay of 1 hour for schedule changes made within 14 days (adding or moving shifts) and the right to decline unscheduled hours.
+  - Paid Leave, a second bank of 40 hours accrued at 1 hour per 35 hours worked, usable for any reason after 90 days (carryover up to 16 hours). Sick leave is usable from day 30.
+  - Lower minimum wage for employers with fewer than 4 employees, tipped wage ($12.96) and youth rate.
+  - Fair Workweek coverage limits (industry, employer size, pay ceiling) and healthcare exceptions are noted in the rule notes, not modelled.

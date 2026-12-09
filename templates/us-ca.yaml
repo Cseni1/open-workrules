@@ -43,6 +43,11 @@ rules:
     effective_from: "2026-01-01"
     source: https://www.dir.ca.gov/dlse/faq_minimumwage.htm
     note: Many cities (e.g. San Francisco, Los Angeles) set higher local minimums.
+  - rule: min_wage
+    params: { amount: 17.40, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://dir.ca.gov/DIRNews/2026/2026-66.html
+    note: Certified by the Department of Finance on 31 July 2026 (a 2.99% inflation adjustment). Fast food workers have a separate 20.00 rate, not modelled.
 
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }

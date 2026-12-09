@@ -1,0 +1,21 @@
+# North Dakota. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-nd
+name: North Dakota
+parent: us
+jurisdiction: { country: US, subdivision: ND }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: ND }
+person_fields: []
+rules:
+  - rule: break_required
+    params: { after_hours: 5, minutes: 30, paid: false }
+    source: https://www.nd.gov/labor/sites/www/files/documents/Min%20Wage%20Poster%20-%20Be%20Legenday%20Logo.pdf
+    note: N.D. Admin. Code 46-02-07-02. Applies when two or more employees are on duty. May be waived by agreement with the employer.
+
+not_modelled:
+  - No state minimum wage above federal ($7.25, no training wage) and no state paid sick leave.
+  - Tipped direct wage ($4.86 an hour; tips plus wage must reach $7.25).
+  - "Not yet confirmed: North Dakota minor hour limits beyond federal."

@@ -1,0 +1,15 @@
+# Georgia. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ga
+name: Georgia
+parent: us
+jurisdiction: { country: US, subdivision: GA }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: GA }
+person_fields: []
+rules: []
+not_modelled:
+  - State minimum wage is $5.15 but the federal $7.25 applies to nearly all employers, so no state rule is modelled (Georgia Department of Labor).
+  - No state overtime beyond federal; no state meal or rest break for adults.
+  - "Not yet confirmed: state limits on hours for minors."

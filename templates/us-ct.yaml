@@ -1,0 +1,14 @@
+# Connecticut. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ct
+name: Connecticut
+parent: us
+jurisdiction: { country: US, subdivision: CT }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: CT }
+person_fields: []
+rules: []
+not_modelled:
+  - "Not yet confirmed: state minimum wage above federal (Connecticut sets its own rate with annual indexing; the labour department page could not be read)."
+  - "Not yet confirmed: state overtime, meal break, paid sick leave and minors' hours rules."

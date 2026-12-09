@@ -1,0 +1,22 @@
+# Florida. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-fl
+name: Florida
+parent: us
+jurisdiction: { country: US, subdivision: FL }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: FL }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 15.00, currency: USD, min_age: 0 }
+    effective_from: "2026-09-30"
+    source: https://floridajobs.org/florida-minimum-wage
+    note: From 2020 constitutional amendment. Indexed to inflation from 2027.
+not_modelled:
+  - Tipped minimum cash wage of $11.98 an hour from 30 September 2026.
+  - "Not yet confirmed: the inflation-adjusted rate from 2027 (the state says increases resume in September 2027, effective the following 1 January)."
+  - 'Minors 16-17 (Fla. Stat. 450.081), during the school session no more than 30 hours a week, no more than 8 hours a day before a school day, no work before 6:30 or after 23:00 before a school day; 30-minute meal after 4 continuous hours when working 8 or more hours. Exemptions for graduates and certain students.'
+  - Minors under 16 school-day and school-week limits (3 hours a school day, 15 a school week, 19:00 curfew before school days) and 30-minute meal after 4 continuous hours.
+  - No state overtime beyond federal; no state meal or rest break for adults.

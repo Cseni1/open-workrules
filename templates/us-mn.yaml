@@ -1,0 +1,55 @@
+# Minnesota. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-mn
+name: Minnesota
+parent: us
+jurisdiction: { country: US, subdivision: MN }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: MN }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 11.41, currency: USD, min_age: 20 }
+    effective_from: "2026-01-01"
+    source: https://dli.mn.gov/minwage
+    note: Applies to all employers. Minneapolis and St. Paul set higher rates.
+  - rule: min_wage
+    params: { amount: 11.87, currency: USD, min_age: 20 }
+    effective_from: "2027-01-01"
+    source: https://dli.mn.gov/news/minimum-wage-rate-adjusted-inflation-jan-1-2027
+    note: Inflation adjustment (3.99%).
+  - rule: min_wage
+    params: { amount: 9.31, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://dli.mn.gov/minwage
+    note: 90-day training wage for workers under 20.
+  - rule: min_wage
+    params: { amount: 9.68, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://dli.mn.gov/news/minimum-wage-rate-adjusted-inflation-jan-1-2027
+    note: 90-day training wage for workers under 20.
+
+  - rule: break_required
+    params: { after_hours: 6, minutes: 30, paid: false }
+    effective_from: "2026-01-01"
+    source: https://dli.mn.gov/breaks
+    note: Meal break of at least 30 minutes for 6 or more consecutive hours (Minn. Stat. 177.254). A break shorter than 20 minutes counts as paid time.
+  - rule: paid_rest_breaks
+    params: { minutes: 15, per_hours: 4, min_shift_hours: 4 }
+    effective_from: "2026-01-01"
+    source: https://dli.mn.gov/breaks
+    note: Rest break of at least 15 minutes, or time to reach the nearest restroom if longer, within each 4 consecutive hours (Minn. Stat. 177.253).
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 48 }
+    effective_from: "2024-01-01"
+    source: https://www.dli.mn.gov/sick-leave
+    note: Earned Sick and Safe Time. Covers employees expected to work 80+ hours a year. Accrual builds up to 80 hours. Minneapolis, St. Paul and other cities may require more.
+
+not_modelled:
+  - No tip credit is allowed (all employees get the full minimum wage).
+  - Nursing home worker minimum wage standards and rideshare driver minimum pay.
+  - Local minimum wage and sick leave ordinances (Minneapolis, St. Paul, others).
+  - Break exemptions (certain agricultural, executive, administrative and professional employees) and collective bargaining differences.

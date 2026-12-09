@@ -1,0 +1,27 @@
+# Ohio. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-oh
+name: Ohio
+parent: us
+jurisdiction: { country: US, subdivision: OH }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: OH }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 11.00, currency: USD, min_age: 15 }
+    effective_from: "2026-01-01"
+    source: https://com.ohio.gov/about-us/media-center/news/Ohio-Minimum-Wage-to-Increase-in-2027
+    note: Applies to non-tipped employees aged 16+ of businesses with annual gross receipts above $405,000. Smaller businesses and 14–15 year olds stay at the federal rate.
+  - rule: min_wage
+    params: { amount: 11.40, currency: USD, min_age: 15 }
+    effective_from: "2027-01-01"
+    source: https://com.ohio.gov/about-us/media-center/news/Ohio-Minimum-Wage-to-Increase-in-2027
+    note: Inflation-indexed (3.5%). Gross-receipts threshold rises to $419,000.
+
+not_modelled:
+  - Tipped wage ($5.50 in 2026, $5.70 from 1 Jan 2027).
+  - Ohio minimum wage does not apply to businesses at or below the gross-receipts threshold or to 14–15 year olds; the federal rate applies to them.
+  - "No state meal or rest break, daily overtime or paid sick leave requirement confirmed. Not yet confirmed: Ohio minor hour limits beyond federal."

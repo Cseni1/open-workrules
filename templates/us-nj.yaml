@@ -1,0 +1,25 @@
+# New Jersey. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-nj
+name: New Jersey
+parent: us
+jurisdiction: { country: US, subdivision: NJ }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: NJ }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 15.92, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml
+    note: Derived from the 2027 release, which states 2027 is 0.56 above the current rate. Most employees.
+  - rule: min_wage
+    params: { amount: 16.48, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml
+    note: Most employees.
+not_modelled:
+  - "Lower rates for seasonal and small employers (fewer than six employees; 16.25 from 1 Jan 2027), agricultural workers (15.00) and long-term care direct care staff (19.48)."
+  - "Tipped cash wage (6.61 from 1 Jan 2027) and tip credit."
+  - "Not yet confirmed: Earned Sick Leave Law (believed 1 hour per 30 worked, 40 hours a year; the official page could not be read), state overtime, and minors' hours."

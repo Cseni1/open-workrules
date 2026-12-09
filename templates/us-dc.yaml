@@ -1,0 +1,22 @@
+# District of Columbia. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-dc
+name: District of Columbia
+parent: us
+jurisdiction: { country: US, subdivision: DC }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: DC }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 18.40, currency: USD, min_age: 0 }
+    effective_from: "2026-07-01"
+    source: https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/2026%20Minimum%20Wage%20Increase%20Notice_0.pdf
+    note: Applies to all employers regardless of size. Rises each 1 July with the Washington-area CPI.
+not_modelled:
+  - DC has its own Accrued Sick and Safe Leave Act (paid sick leave) and a CPI-indexed minimum wage that are DC law, not federal. Not yet confirmed - accrual rates by employer size (not entered here).
+  - The 1 July 2027 minimum wage is not yet published (set by CPI each year).
+  - Tipped minimum cash wage of $10.30 an hour from 1 July 2026.
+  - Living wage rate for district contractors ($18.40 from 1 July 2026).
+  - "Not yet confirmed: DC child labour hours, meal or rest breaks, and any other DC-specific rules."

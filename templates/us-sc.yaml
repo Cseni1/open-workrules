@@ -1,0 +1,15 @@
+# South Carolina. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-sc
+name: South Carolina
+parent: us
+jurisdiction: { country: US, subdivision: SC }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: SC }
+person_fields: []
+rules: []
+not_modelled:
+  - No state minimum wage and no state overtime law; the federal rules apply (South Carolina Department of Labor, Licensing and Regulation).
+  - No state meal or rest break requirement for adults.
+  - "Not yet confirmed: state limits on hours for minors."

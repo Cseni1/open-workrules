@@ -1,0 +1,22 @@
+# Missouri. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-mo
+name: Missouri
+parent: us
+jurisdiction: { country: US, subdivision: MO }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: MO }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 15.00, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026
+    note: Statutory rate (RSMo 290.502). HB 567 (2025) repealed the annual inflation adjustment that was due from 1 Jan 2027, so no 2027 change is scheduled.
+
+not_modelled:
+  - "Paid sick leave: the Proposition A requirement was repealed by HB 567 (2025); no Missouri sick leave mandate applies. 2026 bills to bring it back (SB 989, HB 3419) were not confirmed as passed."
+  - Tipped wage credit.
+  - "Not yet confirmed: Missouri minor hour limits beyond federal; no state meal or rest break requirement known."

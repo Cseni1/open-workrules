@@ -1,0 +1,27 @@
+# San Francisco, California. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ca-san-francisco
+name: San Francisco
+parent: us-ca
+jurisdiction: { country: US, subdivision: CA, city: San Francisco }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: CA }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 19.61, currency: USD, min_age: 0 }
+    effective_from: "2026-07-01"
+    source: https://www.sf.gov/information--minimum-wage-ordinance
+    note: Adjusted each 1 July for inflation. No 1 July 2027 rate is published yet. A lower rate applies to some government-supported employees.
+
+  - rule: shift_notice
+    params: { min_notice_hours: 336 }
+    source: https://www.sf.gov/information--formula-retail-employee-rights-ordinance
+    note: Formula Retail Employee Rights Ordinances. Schedules two weeks ahead, in a covered formula retail business (40 or more establishments worldwide and 20 or more employees in San Francisco).
+
+not_modelled:
+  - "Covered employers are formula retail chains with at least 40 establishments worldwide and 20 or more employees in San Francisco, plus their janitorial and security contractors."
+  - "Predictability pay tiered by notice given (for example one hour for changes under 7 days) and pay for unused on-call shifts."
+  - "Access to hours (priority for added hours for existing part-time staff) and the equal treatment rules for part-time workers."
+  - "Not yet confirmed: any rest-between-shifts rule."

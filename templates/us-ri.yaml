@@ -1,0 +1,24 @@
+# Rhode Island. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ri
+name: Rhode Island
+parent: us
+jurisdiction: { country: US, subdivision: RI }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: RI }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 16.00, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://governor.ri.gov/press-releases/governor-mckee-signs-legislation-raising-rhode-island-minimum-wage
+    note: Rate as stated in the governor's announcement and the enacted bill text; the labour department page could not be read.
+  - rule: min_wage
+    params: { amount: 17.00, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://governor.ri.gov/press-releases/governor-mckee-signs-legislation-raising-rhode-island-minimum-wage
+    note: No further increase is scheduled after 2027.
+not_modelled:
+  - Tipped (subminimum) wage.
+  - "Not yet confirmed: state overtime, paid sick leave (Healthy and Safe Families and Workplaces Act), meal break and minors' hours rules."

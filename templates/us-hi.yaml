@@ -1,0 +1,26 @@
+# Hawaii. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-hi
+name: Hawaii
+parent: us
+jurisdiction: { country: US, subdivision: HI }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: HI }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 16.00, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://labor.hawaii.gov/wsd/
+    note: Stays at 16.00 through 31 December 2027; no increase on 1 January 2027.
+  - rule: min_wage
+    params: { amount: 18.00, currency: USD, min_age: 0 }
+    effective_from: "2028-01-01"
+    source: https://labor.hawaii.gov/wsd/
+    note: Scheduled step in state law.
+
+not_modelled:
+  - "Tipped workers: tip credit up to 1.25 an hour (cash wage 14.75), only if wages and tips reach 23.00 an hour."
+  - "No state paid sick leave requirement (paid leave is by employer policy), no state meal or rest breaks and no state overtime beyond federal."
+  - "Not yet confirmed: Hawaii limits for minors stricter than federal."

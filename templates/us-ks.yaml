@@ -1,0 +1,17 @@
+# Kansas. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ks
+name: Kansas
+parent: us
+jurisdiction: { country: US, subdivision: KS }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: KS }
+person_fields: []
+rules: []
+
+not_modelled:
+  - No state minimum wage above federal. Kansas's own $7.25 minimum wage and 46-hour overtime threshold only cover employees not covered by the FLSA (https://www.dol.ks.gov/employers/workplace-laws).
+  - No state meal or rest break and no state paid sick leave confirmed.
+  - "Not yet confirmed: Kansas hour limits for under-16s (state pages list 3 hours on a school day, 18 hours in a school week); the federal template applies."

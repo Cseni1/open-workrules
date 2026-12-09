@@ -1,0 +1,52 @@
+# Oregon. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-or
+name: Oregon
+parent: us
+jurisdiction: { country: US, subdivision: OR }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: OR }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 14.55, currency: USD, min_age: 0 }
+    effective_from: "2026-07-01"
+    source: https://www.oregon.gov/boli/workers/pages/minimum-wage.aspx
+    note: Non-urban counties rate, the statewide floor. Standard counties pay 15.55 and the Portland metro area pays 16.80 from the same date.
+
+  - rule: break_required
+    params: { after_hours: 6, minutes: 30, paid: false }
+    source: https://www.oregon.gov/boli/workers/pages/meals-and-breaks.aspx
+    note: 30-minute unpaid meal period when the work period is six hours or more.
+
+  - rule: paid_rest_breaks
+    params: { minutes: 10, per_hours: 4, min_shift_hours: 2 }
+    source: https://www.oregon.gov/boli/workers/pages/meals-and-breaks.aspx
+    note: 10 minutes for every four-hour segment or major portion of it. Threshold of 2 hours reflects BOLI's shift-length chart; confirm on review.
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
+    source: https://www.oregon.gov/boli/workers/pages/sick-time.aspx
+    note: Paid for employers with 10 or more employees in Oregon (6 or more if one is in Portland); unpaid but protected for smaller employers.
+
+  - rule: shift_notice
+    params: { min_notice_hours: 336 }
+    source: https://www.oregon.gov/boli/workers/pages/predictive-scheduling.aspx
+    note: Written schedule at least 14 calendar days ahead. Covers retail, hospitality and food service employers with 500 or more employees worldwide.
+  - rule: short_notice_cancellation_pay
+    params: { notice_hours: 336, pay_percent: 50 }
+    source: https://www.oregon.gov/boli/workers/pages/predictive-scheduling.aspx
+    note: Half the regular rate for each scheduled hour not worked when hours are cut or a shift is cancelled. Same coverage as the notice rule.
+  - rule: min_rest_between_shifts
+    params: { hours: 10 }
+    source: https://www.oregon.gov/boli/workers/pages/predictive-scheduling.aspx
+    note: A worker may agree or ask to work inside the 10 hours; those hours are then paid at 1.5 times. Same coverage as the notice rule.
+
+not_modelled:
+  - "Predictability pay of one hour at the regular rate when a shift is added or moved without notice."
+  - "The 1.5 times premium for hours worked inside the 10-hour rest window."
+  - "Predictive scheduling covers only retail, hospitality and food service employers with 500 or more employees worldwide."
+  - "Minimum wage differs by county (standard 15.55, Portland metro 16.80); the rate above is the non-urban floor. No rate for 1 July 2027 is published yet."
+  - "Daily overtime for manufacturing, and state rules for 14-17 year olds."
+  - "State paid family leave (Paid Leave Oregon)."

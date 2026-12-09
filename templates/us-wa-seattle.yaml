@@ -1,0 +1,37 @@
+# Seattle, Washington. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-wa-seattle
+name: Seattle
+parent: us-wa
+jurisdiction: { country: US, subdivision: WA, city: Seattle }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: WA }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 21.30, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://www.seattle.gov/laborstandards/ordinances/minimum-wage
+    note: One rate for all employers since 2025. Indexed to inflation each 1 January.
+  - rule: min_wage
+    params: { amount: 22.14, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://laborstandards.seattle.gov/2026/09/28/office-of-labor-standards-announces-seattles-2027-minimum-wage/
+    note: Announced by the Office of Labor Standards on 28 September 2026.
+
+  - rule: shift_notice
+    params: { min_notice_hours: 336 }
+    source: https://www.seattle.gov/laborstandards/ordinances/secure-scheduling
+    note: Secure Scheduling Ordinance (SMC 14.22). Schedules 14 days ahead for hourly staff of retail and food service employers with 500 or more employees worldwide (full-service restaurants also need 40 or more locations).
+  - rule: min_rest_between_shifts
+    params: { hours: 10 }
+    source: https://www.seattle.gov/laborstandards/ordinances/secure-scheduling
+    note: Hours worked inside the 10-hour gap between a closing and next opening shift are paid at 1.5 times, even if the worker agrees. Same coverage as the notice rule.
+
+not_modelled:
+  - "Covered employers are retail and food service establishments (NAICS 441-453998 and 722) with 500 or more employees worldwide; full-service restaurants also need 40 or more locations."
+  - "Predictability pay for schedule changes inside 14 days (one hour of pay for added hours or moved times)."
+  - "Not yet confirmed: the pay due for cancelled or shortened shifts."
+  - "Access to hours (existing part-timers get first offer of added hours) and the right to decline unscheduled hours."
+  - "Seattle paid sick and safe time and other city labour standards."

@@ -1,0 +1,43 @@
+# Washington. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-wa
+name: Washington
+parent: us
+jurisdiction: { country: US, subdivision: WA }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: WA }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 17.13, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://www.lni.wa.gov/news-events/article/26-17
+    note: Seattle, SeaTac, Bellingham and other cities set higher local minimums.
+  - rule: min_wage
+    params: { amount: 17.73, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://www.lni.wa.gov/news-events/article/26-17
+    note: Announced by Labor and Industries on 30 September 2026.
+
+  - rule: break_required
+    params: { after_hours: 5, minutes: 30, paid: false }
+    source: https://www.lni.wa.gov/workers-rights/workplace-policies/rest-breaks-meal-periods-and-schedules
+    note: Must start between the second and fifth hour. The full 30 minutes is paid if the worker must stay on duty or is called back.
+
+  - rule: paid_rest_breaks
+    params: { minutes: 10, per_hours: 4, min_shift_hours: 3 }
+    source: https://www.lni.wa.gov/workers-rights/workplace-policies/rest-breaks-meal-periods-and-schedules
+    note: No more than three hours of work without a rest break.
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 40 }
+    source: https://www.lni.wa.gov/workers-rights/workplace-policies/rest-breaks-meal-periods-and-schedules
+    note: Usable from the 90th calendar day. At least 40 hours of unused leave carry over each year.
+
+not_modelled:
+  - "Not yet confirmed: Washington limits for 16-17 year olds (hours, school-day limits)."
+  - "Subminimum wage for 14-15 year olds (85% of the state minimum, 15.07 from 1 Jan 2027)."
+  - "Overtime-exempt salary threshold (multiple of the state minimum wage)."
+  - "Local city minimum wages (Seattle, SeaTac, Bellingham and others) and Seattle Secure Scheduling; see the city templates."
+  - "State paid family and medical leave."

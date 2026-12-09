@@ -1,0 +1,15 @@
+# Wyoming. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-wy
+name: Wyoming
+parent: us
+jurisdiction: { country: US, subdivision: WY }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: WY }
+person_fields: []
+rules: []
+not_modelled:
+  - "No state minimum wage above federal: the state rate is 5.15 but employers covered by the federal law pay 7.25 (source: https://www.dol.gov/agencies/whd/minimum-wage/state)."
+  - "No state overtime, break or sick leave rules beyond federal."
+  - "Not yet confirmed: state limits for minors stricter than federal."

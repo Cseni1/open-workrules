@@ -1,0 +1,15 @@
+# Pennsylvania. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-pa
+name: Pennsylvania
+parent: us
+jurisdiction: { country: US, subdivision: PA }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: PA }
+person_fields: []
+rules: []
+not_modelled:
+  - "Not yet confirmed: whether any state minimum wage above federal applies (the labour department page could not be read)."
+  - "Not yet confirmed: state overtime, break, and minors' hours rules."
+  - City rules, including Philadelphia Fair Workweek, are in the city template us-pa-philadelphia.

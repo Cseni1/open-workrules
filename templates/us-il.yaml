@@ -1,0 +1,48 @@
+# Illinois. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-il
+name: Illinois
+parent: us
+jurisdiction: { country: US, subdivision: IL }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: IL }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 15.00, currency: USD, min_age: 18 }
+    effective_from: "2025-01-01"
+    source: https://labor.illinois.gov/laws-rules/fls/minimum-wage-law.html
+    note: No change scheduled for 1 Jan 2027. Chicago, Cook County and other places set higher local rates.
+  - rule: min_wage
+    params: { amount: 13.00, currency: USD, min_age: 0 }
+    effective_from: "2025-01-01"
+    source: https://labor.illinois.gov/laws-rules/fls/minimum-wage-law.html
+    note: Under 18, working fewer than 650 hours a calendar year.
+
+  - rule: break_required
+    params: { after_hours: 7.5, minutes: 20, paid: false }
+    source: https://labor.illinois.gov/faqs/odrisa-faq.html
+    note: One Day Rest in Seven Act. Must start no later than 5 hours into the shift. Does not cover employees whose meal periods are set by a collective bargaining agreement. IDOL's FAQ does not state the length; 20 minutes is from the statute (820 ILCS 140).
+  - rule: break_required
+    params: { after_hours: 12, minutes: 20, paid: false }
+    source: https://labor.illinois.gov/faqs/odrisa-faq.html
+    note: "Second meal period (statute: another 20 minutes for every additional 4.5 hours)."
+  - rule: weekly_rest
+    params: { hours: 24, per_days: 7 }
+    source: https://labor.illinois.gov/faqs/odrisa-faq.html
+    note: One Day Rest in Seven Act. Employers can obtain a permit if all employees working a seventh day volunteer.
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 40, annual_minimum_hours: 40 }
+    effective_from: "2024-01-01"
+    source: https://labor.illinois.gov/laws-rules/paidleave.html
+    note: Paid Leave for All Workers Act. Leave can be used for any reason after 90 days. Does not apply where a city or county already has its own paid leave ordinance (for example Chicago, Cook County).
+
+not_modelled:
+  - Tipped wage ($9.00, 60% of the minimum).
+  - Paid Leave for All Workers Act is leave for any reason, not only sickness; carryover and use limits are not modelled.
+  - "Illinois Child Labor Law limits for under-16s (3 hours on school days, 8 on non-school days). Not yet confirmed: sources conflict on the school-week limit; the federal template applies."
+  - "Not yet confirmed: whether Illinois sets hour limits for 16–17 year olds beyond federal."
+  - City and county ordinances (Chicago has its own file).

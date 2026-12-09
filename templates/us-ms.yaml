@@ -1,0 +1,15 @@
+# Mississippi. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ms
+name: Mississippi
+parent: us
+jurisdiction: { country: US, subdivision: MS }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: MS }
+person_fields: []
+rules: []
+not_modelled:
+  - "No state minimum wage; the federal rate applies (US DOL state table lists none for Mississippi)."
+  - "No state overtime, meal or rest break rules beyond federal."
+  - "Not yet confirmed: state child labour hour limits (no state source reached on 9 Dec 2026)."

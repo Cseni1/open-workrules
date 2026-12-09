@@ -1,0 +1,15 @@
+# Oklahoma. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ok
+name: Oklahoma
+parent: us
+jurisdiction: { country: US, subdivision: OK }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: OK }
+person_fields: []
+rules: []
+not_modelled:
+  - "State minimum wage is 7.25 USD, equal to federal (since 24 Jul 2000). The state law covers employers with 10 or more full-time-equivalent employees and/or over 100,000 USD annual gross sales unless federal law covers them. Source: oklahoma.gov/labor wage and hour FAQ."
+  - "No state overtime beyond federal (time and a half over 40 hours a week where federal law applies); no break requirement for workers 16 or older."
+  - "Oklahoma child labour law requires break and lunch periods for 14- and 15-year-olds. Not yet confirmed: the minutes and hours."

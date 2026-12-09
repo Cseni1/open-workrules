@@ -1,0 +1,20 @@
+# Emeryville, California. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ca-emeryville
+name: Emeryville
+parent: us-ca
+jurisdiction: { country: US, subdivision: CA, city: Emeryville }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: CA }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 20.34, currency: USD, min_age: 0 }
+    effective_from: "2026-07-01"
+    source: https://www.emeryville.org/files/assets/city/v/1/2026-business-official-notice-english.pdf
+    note: Same rate for small and large businesses. Adjusted each 1 July for inflation. No 1 July 2027 rate is published yet.
+
+not_modelled:
+  - "No city predictive scheduling law found; the state template applies."
+  - "Living wage for city contractors (19.50 for 2026-2027)."

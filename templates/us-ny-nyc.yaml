@@ -1,0 +1,42 @@
+# New York City. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ny-nyc
+name: New York City
+parent: us-ny
+jurisdiction: { country: US, subdivision: NY, city: New York City }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: NY }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 17.00, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://www.nysenate.gov/legislation/laws/LAB/652
+    note: Also applies in Nassau, Suffolk and Westchester counties.
+  - rule: min_wage
+    params: { amount: 17.00, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://dol.ny.gov/minimum-wage-0
+    note: The labour department says the rate stays the same on 1 Jan 2027.
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
+    source: https://www.nyc.gov/site/dca/about/paid-sick-leave-FAQs.page
+    note: Earned Safe and Sick Time Act (protected time off). Up to 40 hours a year at employers with fewer than 100 employees, 56 hours at 100 or more. Paid except at employers with 4 or fewer employees and net income under 1 million. Also 32 unpaid hours available at once (from 22 Feb 2026) and 20 paid prenatal hours.
+
+  - rule: shift_notice
+    params: { min_notice_hours: 336 }
+    source: https://www.nyc.gov/site/dca/businesses/fairworkweek-deductions-laws-employers.page
+    note: Fair Workweek, fast food (chains with 30 or more establishments), schedule 14 days ahead; changes inside that window cost the employer a premium. Retail employers (20 or more employees) give 72 hours; they are shown here at the stricter fast food figure.
+  - rule: min_rest_between_shifts
+    params: { hours: 11 }
+    source: https://www.nyc.gov/assets/dca/downloads/pdf/workers/FAQs-FairWorkweek-FastFood.pdf
+    note: Fast food only. A "clopening" with under 11 hours is allowed only with the worker's written consent and a 100 USD premium. Not addressed for retail.
+
+not_modelled:
+  - Fair Workweek covers fast food chains (30 or more establishments nationally) and retail employers (20 or more employees); other industries are not covered.
+  - Fast food schedule change premiums (10 to 75 USD per change, by notice given), the 100 USD clopening premium, and retail rules (72 hours notice, limits on cancelling shifts inside that window, no on-call shifts).
+  - Fast food right to be offered extra hours before new hires, and limit on cutting hours by more than 15% without cause (not the same as guaranteed hours offers).
+  - "Not yet confirmed: exact fast food coverage thresholds and 2026 premium amounts from the statute text; check DCWP."
+  - Safe and sick time uses (domestic violence, caring), and the 2026 added paid prenatal leave beyond the figures above.

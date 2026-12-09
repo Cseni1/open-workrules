@@ -1,0 +1,25 @@
+# West Virginia. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-wv
+name: West Virginia
+parent: us
+jurisdiction: { country: US, subdivision: WV }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: WV }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 8.75, currency: USD, min_age: 0 }
+    effective_from: "2016-01-01"
+    source: https://labor.wv.gov/wage-hour/jobs-act/minimum-wage
+    note: Applies where an employer has 6 or more non-exempt employees at one permanent work location; otherwise federal. A training wage applies to workers 20 or younger in their first 90 days.
+  - rule: break_required
+    params: { after_hours: 6, minutes: 20, paid: true }
+    source: https://code.wvlegislature.gov/21-3-10A/
+    note: A workday of 6 or more hours needs at least 20 minutes for meal breaks, which may be split. Not required if the employee already gets a lunch or break period, or may take restroom breaks and eat while working. Breaks of 20 minutes or less must be paid.
+not_modelled:
+  - Tipped minimum cash wage of $2.62 an hour.
+  - State overtime applies only to employers not covered by the federal FLSA, and is the same 40-hour week.
+  - School-day hour limits for under-16s (3 hours a school day, 18 a school week).
+  - "Not yet confirmed: any 2027 change to the state minimum wage (none listed on the state page)."

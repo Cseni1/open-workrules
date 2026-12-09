@@ -1,0 +1,15 @@
+# North Carolina. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-nc
+name: North Carolina
+parent: us
+jurisdiction: { country: US, subdivision: NC }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: NC }
+person_fields: []
+rules: []
+not_modelled:
+  - State minimum wage is $7.25, the same as federal; no state overtime beyond federal; no state meal or rest break for adults.
+  - Tipped minimum cash wage of $2.13 an hour (federal level).
+  - "Not yet confirmed: state limits on hours for minors (under-16 school-day limits and a school-night limit for 16-17 year olds are reported by the US Department of Labor)."

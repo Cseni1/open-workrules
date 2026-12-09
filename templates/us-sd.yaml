@@ -1,0 +1,22 @@
+# South Dakota. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-sd
+name: South Dakota
+parent: us
+jurisdiction: { country: US, subdivision: SD }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: SD }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 11.85, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://dlr.sd.gov/employment_laws/minimum_wage.aspx
+    note: Inflation-indexed each year (SDCL 60-11-3.2).
+
+not_modelled:
+  - "Not yet confirmed: the 1 January 2027 rate. News reports say $12.30, but no Department of Labor and Regulation page confirmed it."
+  - Tipped wage (half the minimum wage).
+  - No state meal or rest break and no state paid sick leave confirmed.

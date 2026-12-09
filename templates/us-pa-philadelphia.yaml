@@ -1,0 +1,27 @@
+# Philadelphia. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-pa-philadelphia
+name: Philadelphia
+parent: us-pa
+jurisdiction: { country: US, subdivision: PA, city: Philadelphia }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: PA }
+person_fields: []
+rules:
+  - rule: shift_notice
+    params: { min_notice_hours: 336 }
+    effective_from: "2021-01-01"
+    source: https://www.phila.gov/media/20231218102835/FWW-FAQ-December-2023.pdf
+    note: Fair Workweek (Philadelphia Code chapter 9-4600, in force 1 April 2020; notice was 10 days until 1 Jan 2021). Covers retail, hospitality and food service employers with 250 or more employees and 30 or more locations worldwide. Publish the schedule 14 days ahead.
+  - rule: min_rest_between_shifts
+    params: { hours: 9 }
+    effective_from: "2020-04-01"
+    source: https://www.phila.gov/media/20200213173852/Fair-Workweek-Poster-Translations.pdf
+    note: Same covered employers. The worker may decline a shift starting under 9 hours after the last; working it needs written consent and a premium.
+
+not_modelled:
+  - Fair Workweek applies only to retail, hospitality and food service employers with 250 or more employees and 30 or more locations worldwide.
+  - "Not yet confirmed: premium amounts for rest-period and schedule changes, and pay for cancelled hours (sources differ; check section 9-4604)."
+  - Right to a good faith work estimate at hire, and the duty to offer extra hours to existing employees first.
+  - No general Philadelphia minimum wage above the state rate has been confirmed.

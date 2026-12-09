@@ -1,0 +1,20 @@
+# Arkansas. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ar
+name: Arkansas
+parent: us
+jurisdiction: { country: US, subdivision: AR }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: AR }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 11.00, currency: USD, min_age: 0 }
+    effective_from: "2021-01-01"
+    source: https://www.labor.arkansas.gov/labor-standards/minimum-wage/
+    note: Covers employers with 4 or more employees. No 2027 rate is published on the page (checked 9 Dec 2026).
+not_modelled:
+  - "Tipped employee minimum wage (the state page shows 2.63 USD an hour)."
+  - "No state overtime beyond federal (time and a half over 40 hours a week); no state meal or rest break requirement found."
+  - "Not yet confirmed: Arkansas child labour hour limits for under 16s (the page refers to the Child Labor Rules PDF, not read). Work permits are no longer required since Act 195 of 2023."

@@ -1,0 +1,20 @@
+# Berkeley, California. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ca-berkeley
+name: Berkeley
+parent: us-ca
+jurisdiction: { country: US, subdivision: CA, city: Berkeley }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: CA }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 19.61, currency: USD, min_age: 0 }
+    effective_from: "2026-07-01"
+    source: https://berkeleyca.gov/sites/default/files/2026-04/MinimumWagePublicNotice-July2026-English-ADA_0.pdf
+    note: Adjusted each 1 July by the San Francisco-Oakland CPI-W. No 1 July 2027 rate is published yet.
+
+not_modelled:
+  - "No city predictive scheduling law found; the state template applies."
+  - "City paid sick leave and living wage for city contractors."

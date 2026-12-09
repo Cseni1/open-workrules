@@ -1,0 +1,14 @@
+# Vermont. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-vt
+name: Vermont
+parent: us
+jurisdiction: { country: US, subdivision: VT }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: VT }
+person_fields: []
+rules: []
+not_modelled:
+  - "Not yet confirmed: current and 2027 state minimum wage (indexed annually under 21 VSA 384; the labour department page could not be read)."
+  - "Not yet confirmed: state paid sick leave, rest break and minors' hours rules."

@@ -1,0 +1,27 @@
+# Nebraska. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ne
+name: Nebraska
+parent: us
+jurisdiction: { country: US, subdivision: NE }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: NE }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 15.00, currency: USD, min_age: 18 }
+    effective_from: "2026-01-01"
+    source: https://dol.nebraska.gov/laborstandards
+    note: 2026 rate from the Nebraska Department of Labor schedule.
+  - rule: min_wage
+    params: { amount: 15.26, currency: USD, min_age: 18 }
+    effective_from: "2027-01-01"
+    source: https://dol.nebraska.gov/PressRelease/Details/338
+    note: Annual adjustment under LB 258 (2026). Omaha has argued for a higher local rate.
+
+not_modelled:
+  - "Paid sick time: the Nebraska Healthy Families and Workplaces Act has been in force since 1 October 2025 (employers with 11 or more employees, per the Nebraska Department of Labor; https://dol.nebraska.gov/LaborStandards/WorkerRights/PSTFAQs). Not yet confirmed: the accrual rate and annual cap, and whether 2026 bill LB 1249 changed it."
+  - Tipped cash wage ($2.13) and the lower youth and training wages for under-20s.
+  - "Not yet confirmed: Nebraska minor hour limits beyond federal; no state meal or rest break requirement known."

@@ -1,0 +1,26 @@
+# Maryland. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-md
+name: Maryland
+parent: us
+jurisdiction: { country: US, subdivision: MD }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: MD }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 15.00, currency: USD, min_age: 0 }
+    source: https://www.labor.maryland.gov/labor/wages/wagehrfacts.shtml
+    note: Employees under 18 may be paid 85% of the state minimum. Some counties set higher rates.
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 0 }
+    source: https://labor.maryland.gov/paidleave/paidleavefaqs.shtml
+    note: Earned sick and safe leave. Accrual capped at 40 hours a year, with up to 40 hours carried over and a total balance of 64 hours. Employers with 15 or more employees must pay it; smaller employers may provide it unpaid. Employees who regularly work under 12 hours a week are not covered. Use after 106 days of employment.
+not_modelled:
+  - Montgomery County minimum wage (higher than state; size-tiered, $18.00 / $16.50 / $15.95 as of 1 July 2026 per the state's wage page), plus Howard County ($16.00) and Prince George's County ($15.30).
+  - Youth minimum wage of 85% for under 18s.
+  - Tipped minimum cash wage of $3.63 an hour.
+  - Overtime after 48 hours for bowling alley and non-hospital residential care staff, and after 60 hours for non-exempt agricultural workers (rare; federal 40 applies elsewhere).
+  - School-day hour limits for under-16s and the 12-hour combined work and school limit for 16-17 year olds.
+  - "Not yet confirmed: any 2027 state minimum wage increase (a bill to raise it to $17.00 was proposed in 2026; no enactment found; state page lists none)."

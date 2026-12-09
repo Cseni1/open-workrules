@@ -1,0 +1,26 @@
+# Virginia. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-va
+name: Virginia
+parent: us
+jurisdiction: { country: US, subdivision: VA }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: VA }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 12.77, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://doli.virginia.gov/fact-sheet-va-minimum-wage-act-101/
+    note: Does not exempt employers by size.
+  - rule: min_wage
+    params: { amount: 13.75, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://doli.virginia.gov/wp-content/uploads/2026/12/2027-Virginia-Minimum-Wage-Notice.pdf
+    note: Set by 2026 legislation (HB1), which also raises the rate to $15.00 on 1 January 2028.
+not_modelled:
+  - Tipped minimum cash wage of $2.13 an hour (tips must bring pay to the minimum).
+  - Meal break of 30 minutes after 5 hours for minors under 16.
+  - School-day hour limits for under-16s (3 hours a school day, 18 a school week).
+  - "Not yet confirmed: whether a state meal break applies to 16-17 year olds; statewide paid sick leave beyond home health workers."

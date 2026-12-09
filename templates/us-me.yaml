@@ -1,0 +1,15 @@
+# Maine. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-me
+name: Maine
+parent: us
+jurisdiction: { country: US, subdivision: ME }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: ME }
+person_fields: []
+rules: []
+not_modelled:
+  - "Not yet confirmed: current and 2027 state minimum wage. The statute (legislature.maine.gov, 26 MRSA 652) confirms annual indexing to the Northeast CPI-W from 1 Jan 2027, but the labour department's published rates could not be read."
+  - "Not yet confirmed: state overtime, break, paid leave and minors' hours rules."
+  - Local minimum wages (for example Portland) are not modelled.

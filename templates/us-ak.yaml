@@ -1,0 +1,36 @@
+# Alaska. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ak
+name: Alaska
+parent: us
+jurisdiction: { country: US, subdivision: AK }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: AK }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 14.00, currency: USD, min_age: 0 }
+    effective_from: "2026-07-01"
+    source: https://dol.alaska.gov/lss/ballot-1-faq-2025.html
+    note: Set by Ballot Measure 1.
+  - rule: min_wage
+    params: { amount: 15.00, currency: USD, min_age: 0 }
+    effective_from: "2027-07-01"
+    source: https://dol.alaska.gov/lss/ballot-1-faq-2025.html
+    note: Inflation indexing starts 1 January 2028.
+
+  - rule: overtime
+    params: { basis: daily, after_hours: 8, multiplier: 1.5 }
+    source: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=23.10.050&secEnd=23.10.150
+    note: AS 23.10.060, also after 40 hours a week. Not for employers with fewer than four employees and some other exemptions. A voluntary flexible plan allows 10 hours a day.
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
+    source: https://www.labor.alaska.gov/lss/sick-leave-faq.html
+    note: Accrual and use cap is 40 hours for employers with fewer than 15 full-time equivalents and 56 hours for 15 or more. The lower figure is shown.
+
+not_modelled:
+  - "Salary threshold for exempt staff, which rises with the minimum wage."
+  - "Not yet confirmed: Alaska limits for minors stricter than federal."
+  - "No state meal or rest break rules."

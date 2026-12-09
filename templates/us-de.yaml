@@ -1,0 +1,26 @@
+# Delaware. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-de
+name: Delaware
+parent: us
+jurisdiction: { country: US, subdivision: DE }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: DE }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 15.00, currency: USD, min_age: 0 }
+    effective_from: "2025-01-01"
+    source: https://industrialaffairs.delaware.gov/wage-hour
+  - rule: break_required
+    params: { after_hours: 7.5, minutes: 30, paid: false }
+    source: https://delcode.delaware.gov/title19/c007/sc01/index.html
+    note: 19 Del. C. s.707. Taken after the first 2 hours and before the last 2 hours of work. Does not apply where a collective agreement or written agreement provides otherwise, or to certain school staff. Minors under 18 are also entitled to a 30-minute break after 5 consecutive hours (per the Division of Industrial Affairs).
+not_modelled:
+  - Tipped minimum cash wage of $2.23 an hour.
+  - No 2027 minimum wage change published by the state as of 9 Dec 2026.
+  - School-day hour limits for under-16s (4 hours a school day) and the 12-hour combined work and school limit for 16-17 year olds.
+  - 5-hour meal break for minors under 18 (the 7.5-hour rule above is modelled for adults).
+  - State paid leave (family leave) rules.
+  - "Not yet confirmed: state paid sick leave (none found in sources checked)."

@@ -1,0 +1,15 @@
+# Texas. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-tx
+name: Texas
+parent: us
+jurisdiction: { country: US, subdivision: TX }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: TX }
+person_fields: []
+rules: []
+not_modelled:
+  - "State minimum wage equals the federal 7.25 USD (US DOL state table); no state overtime beyond federal."
+  - "Not yet confirmed: Texas child labour hour limits for 14-15 year olds (twc.texas.gov and statutes.capitol.texas.gov were not reachable on 9 Dec 2026)."
+  - "No state meal or rest break requirement beyond federal."

@@ -1,0 +1,18 @@
+# Tennessee. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-tn
+name: Tennessee
+parent: us
+jurisdiction: { country: US, subdivision: TN }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: TN }
+person_fields: []
+rules:
+  - rule: break_required
+    params: { after_hours: 6, minutes: 30, paid: false }
+    source: https://www.dol.gov/agencies/whd/state/meal-breaks
+    note: Tennessee Code 50-2-103. Applies to employees scheduled for 6 or more consecutive hours; the break cannot be scheduled during or before the first hour of work. Tipped food and beverage workers may waive it in writing. Not applicable where the work gives ample opportunity for a meal break. Source is the US DOL summary; tn.gov was not reachable on 9 Dec 2026.
+not_modelled:
+  - "No state minimum wage; the federal rate applies. No state overtime beyond federal; no state rest break requirement."
+  - "Not yet confirmed: Tennessee child labour hour limits (tn.gov returned 403 on 9 Dec 2026)."

@@ -1,0 +1,27 @@
+# Los Angeles, California. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ca-los-angeles
+name: Los Angeles
+parent: us-ca
+jurisdiction: { country: US, subdivision: CA, city: Los Angeles }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: CA }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 18.42, currency: USD, min_age: 0 }
+    effective_from: "2026-07-01"
+    source: https://wagesla.lacity.gov/
+    note: City of Los Angeles rate per the Office of Wage Standards notice. Unincorporated Los Angeles County has its own rate. No 1 July 2027 rate is published yet. The California rate (17.40 from 1 Jan 2027) is lower, so the city rate applies.
+
+  - rule: shift_notice
+    params: { min_notice_hours: 336 }
+    source: https://wagesla.lacity.gov/fair-work-week-information
+    note: Fair Work Week Ordinance. Retail employers with over 300 employees globally. Schedules 14 days ahead; the city's rules require written consent to a change made inside 14 days.
+
+not_modelled:
+  - "Covered employers are retail businesses (NAICS 44-45) with at least 300 employees globally (franchisees only above 15,000 sq ft). Workers must do at least two hours a week in the city."
+  - "Not yet confirmed: predictability pay amounts and the rest-between-shifts rule (10 hours was reported but not confirmed on a city page)."
+  - "Good-faith estimate of hours at hire, access to hours, and the right to decline schedule changes."
+  - "A city proposal (August 2026) would extend the ordinance to fast food; status not checked."

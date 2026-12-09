@@ -1,0 +1,25 @@
+# Montana. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-mt
+name: Montana
+parent: us
+jurisdiction: { country: US, subdivision: MT }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: MT }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 10.85, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage
+    note: Adjusted each year from the consumer price index. No tip credit.
+  - rule: min_wage
+    params: { amount: 11.20, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/MW-Determination-Letter1.pdf
+    note: Department of Labor and Industry notice of 7 October 2026 (MCA 39-3-409).
+
+not_modelled:
+  - "A business not covered by the federal law with gross annual sales of 110,000 or less may pay 4.00; workers covered by the federal law get the Montana rate."
+  - "No state overtime beyond federal, no state meal or rest break rules and no statewide paid sick leave."

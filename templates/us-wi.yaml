@@ -1,0 +1,22 @@
+# Wisconsin. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-wi
+name: Wisconsin
+parent: us
+jurisdiction: { country: US, subdivision: WI }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: WI }
+person_fields: []
+rules:
+  - rule: minor_restrictions
+    params: { under_age: 18, break_after_hours: 6, break_minutes: 30 }
+    source: https://dwd.wisconsin.gov/er/laborstandards/workpermit/lawguide.htm
+    note: Minors cannot work more than 6 consecutive hours without a 30-minute duty-free meal period.
+
+not_modelled:
+  - No state minimum wage above federal ($7.25; $5.90 opportunity wage for the first 90 days is below federal, so not modelled).
+  - Minors aged 16–17 are paid time and a half after 10 hours a day or 40 hours a week (Wisconsin DWD guide).
+  - 16–17 year olds who work after 23:00 must have 8 hours of rest before the next shift.
+  - Meal periods for adults are recommended, not required. No state paid sick leave.

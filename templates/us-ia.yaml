@@ -1,0 +1,21 @@
+# Iowa. Adds to the US federal template; the stricter value wins.
+# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ia
+name: Iowa
+parent: us
+jurisdiction: { country: US, subdivision: IA }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: IA }
+person_fields: []
+rules:
+  - rule: minor_restrictions
+    params: { under_age: 16, break_after_hours: 5, break_minutes: 30 }
+    source: https://dial.iowa.gov/hearings/wage-and-child-labor/child-labor
+    note: Iowa DIAL says 14- and 15-year-olds must get a 30-minute break (paid or unpaid) on shifts of 5 hours or more.
+
+not_modelled:
+  - No state minimum wage above federal ($7.25) and no state paid sick leave, from DIAL's wage FAQ (https://dial.iowa.gov/i-need/claims/how-do-i-wage-claim/wage-claims-faq). The page may be dated.
+  - No meal break required for adults; toilet breaks must be allowed when needed.
+  - Under-16 hour limits (Iowa Code 92.7; 16–17 year olds may work adult hours) are not modelled; not yet confirmed because source versions differ.

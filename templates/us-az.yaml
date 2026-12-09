@@ -1,0 +1,31 @@
+# Arizona. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-az
+name: Arizona
+parent: us
+jurisdiction: { country: US, subdivision: AZ }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: AZ }
+person_fields: []
+rules:
+  - rule: min_wage
+    params: { amount: 15.15, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://www.azica.gov/labor-minimum-wage-info
+    note: Flagstaff and Tucson set higher local minimums.
+  - rule: min_wage
+    params: { amount: 15.65, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://www.azica.gov/labor-minimum-wage-info
+    note: Set by the Industrial Commission of Arizona from the inflation adjustment.
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 24 }
+    source: https://www.azleg.gov/ars/23/00372.htm
+    note: Annual accrual and use cap is 24 hours for employers with fewer than 15 employees in Arizona and 40 hours for 15 or more. The lower figure is shown. Usable after 90 days.
+
+not_modelled:
+  - "Tipped workers: employers may take a $3.00 tip credit (cash wage 12.15 in 2026, 12.65 in 2027)."
+  - "Local minimum wages (Flagstaff, Tucson)."
+  - "No state meal or rest break rules and no state daily overtime beyond federal."

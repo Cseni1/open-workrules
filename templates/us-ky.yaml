@@ -1,0 +1,15 @@
+# Kentucky. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+id: us-ky
+name: Kentucky
+parent: us
+jurisdiction: { country: US, subdivision: KY }
+status: draft
+reviewed_on: null
+currency: USD
+holidays: { provider: python-holidays, country: US, subdivision: KY }
+person_fields: []
+rules: []
+not_modelled:
+  - "State minimum wage equals the federal 7.25 USD; no state overtime beyond federal."
+  - "Meal period: a reasonable off-duty period, ordinarily 30 minutes, between the 3rd and 5th hour of work; shorter periods allowed in special conditions; can be varied by agreement (KRS 337.355). Source: dol.gov state meal-break table."
+  - "Not yet confirmed: Kentucky rest break rule (KRS 337.365) and child labour hour limits; labor.ky.gov, elc.ky.gov and apps.legislature.ky.gov were not reachable on 9 Dec 2026."
