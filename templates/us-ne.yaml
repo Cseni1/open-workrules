@@ -1,5 +1,6 @@
 # Nebraska. Adds to the US federal template; the stricter value wins.
 # DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser). dol.nebraska.gov and nebraskalegislature.gov did not load in the browser (timeouts), so Nebraska values below were read from the text those official pages show in search results.
 id: us-ne
 name: Nebraska
 parent: us
@@ -11,17 +12,23 @@ holidays: { provider: python-holidays, country: US, subdivision: NE }
 person_fields: []
 rules:
   - rule: min_wage
-    params: { amount: 15.00, currency: USD, min_age: 18 }
+    params: { amount: 15.00, currency: USD, min_age: 16 }
     effective_from: "2026-01-01"
     source: https://dol.nebraska.gov/laborstandards
-    note: 2026 rate from the Nebraska Department of Labor schedule.
+    note: 2026 rate from the Nebraska Department of Labor schedule. Applies from age 16; only 14 and 15 year olds may be paid the youth wage (see not_modelled).
   - rule: min_wage
-    params: { amount: 15.26, currency: USD, min_age: 18 }
+    params: { amount: 15.26, currency: USD, min_age: 16 }
     effective_from: "2027-01-01"
-    source: https://dol.nebraska.gov/PressRelease/Details/338
-    note: Annual adjustment under LB 258 (2026). Omaha has argued for a higher local rate.
+    source: https://dol.nebraska.gov/LaborStandards/Home
+    note: Department of Labor home page headline "$15.26 Minimum Wage Effective January 1, 2027". Annual adjustment under LB 258 (2026).
+
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
+    source: https://dol.nebraska.gov/LaborStandards/PaidSickTime/PSTFAQs
+    note: "Healthy Families and Workplaces Act, employers with 11 or more employees. Accrual starts after 80 hours of employment (Neb. Rev. Stat. 48-3803: at least 1 hour per 30 worked). Annual cap 40 hours at 11-19 employees, 56 hours at 20 or more."
 
 not_modelled:
-  - "Paid sick time: the Nebraska Healthy Families and Workplaces Act has been in force since 1 October 2025 (employers with 11 or more employees, per the Nebraska Department of Labor; https://dol.nebraska.gov/LaborStandards/WorkerRights/PSTFAQs). Not yet confirmed: the accrual rate and annual cap, and whether 2026 bill LB 1249 changed it."
-  - Tipped cash wage ($2.13) and the lower youth and training wages for under-20s.
+  - "Paid sick time: 56 hours a year (not 40) for employers with 20 or more employees. Not yet confirmed: whether bill LB 1249 (2026, carryover changes) became law; only its introduced text was found."
+  - "Youth minimum wage of 13.50 for 14 and 15 year olds from 18 July 2026 (Department of Labor minimum wage notice); 13.70 from 1 Jan 2030."
+  - Tipped cash wage ($2.13).
   - "Not yet confirmed: Nebraska minor hour limits beyond federal; no state meal or rest break requirement known."

@@ -1,4 +1,5 @@
 # District of Columbia. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-dc
 name: District of Columbia
 parent: us
@@ -14,8 +15,12 @@ rules:
     effective_from: "2026-07-01"
     source: https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/2026%20Minimum%20Wage%20Increase%20Notice_0.pdf
     note: Applies to all employers regardless of size. Rises each 1 July with the Washington-area CPI.
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 87, annual_minimum_hours: 24 }
+    source: https://code.dccouncil.gov/us/dc/council/code/sections/32-531.02
+    note: Accrued Sick and Safe Leave Act. Accrual is tiered by employer size; the lowest tier is shown (24 or fewer employees, 1 hour per 87 hours, up to 3 days a year, taken as 24 hours). 25-99 employees 1 per 43 hours up to 5 days; 100 or more 1 per 37 hours up to 7 days; tipped restaurant and bar staff 1 per 43 hours up to 5 days. Leave can be used after 90 days.
 not_modelled:
-  - DC has its own Accrued Sick and Safe Leave Act (paid sick leave) and a CPI-indexed minimum wage that are DC law, not federal. Not yet confirmed - accrual rates by employer size (not entered here).
+  - DC's paid sick leave tiers above the lowest one (see the rule note) and a CPI-indexed minimum wage are DC law, not federal.
   - The 1 July 2027 minimum wage is not yet published (set by CPI each year).
   - Tipped minimum cash wage of $10.30 an hour from 1 July 2026.
   - Living wage rate for district contractors ($18.40 from 1 July 2026).

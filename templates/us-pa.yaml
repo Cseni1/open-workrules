@@ -1,4 +1,5 @@
 # Pennsylvania. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-pa
 name: Pennsylvania
 parent: us
@@ -8,8 +9,12 @@ reviewed_on: null
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: PA }
 person_fields: []
-rules: []
+rules:
+  - rule: minor_restrictions
+    params: { under_age: 18, break_after_hours: 5, break_minutes: 30 }
+    source: https://www.pa.gov/agencies/dli/resources/compliance-laws-and-regulations/labor-management-relations/child-labor-act
+    note: Child Labor Act. All child workers must get a 30-minute meal period on or before five consecutive hours of work. No more than six consecutive days.
 not_modelled:
-  - "Not yet confirmed: whether any state minimum wage above federal applies (the labour department page could not be read)."
-  - "Not yet confirmed: state overtime, break, and minors' hours rules."
+  - "State minimum wage is 7.25 for non-tipped workers, the same as federal (Department of Labor and Industry); nothing above federal applies."
+  - "Child Labor Act hours for 14-15 year olds (school-day, school-week and night limits) and 16-17 year olds (hours depend on school status; the department's abstract LLC-5 lists them in a table that could not be read)."
   - City rules, including Philadelphia Fair Workweek, are in the city template us-pa-philadelphia.

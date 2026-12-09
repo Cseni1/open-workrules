@@ -1,4 +1,5 @@
 # Seattle, Washington. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-wa-seattle
 name: Seattle
 parent: us-wa
@@ -24,6 +25,10 @@ rules:
     params: { min_notice_hours: 336 }
     source: https://www.seattle.gov/laborstandards/ordinances/secure-scheduling
     note: Secure Scheduling Ordinance (SMC 14.22). Schedules 14 days ahead for hourly staff of retail and food service employers with 500 or more employees worldwide (full-service restaurants also need 40 or more locations).
+  - rule: short_notice_cancellation_pay
+    params: { notice_hours: 336, pay_percent: 50 }
+    source: https://www.seattle.gov/laborstandards/ordinances/secure-scheduling
+    note: After the schedule is posted, the employer pays half the hours not worked when an employee is sent home early from a shift, and half the hours not worked for an on-call shift with no call-in. Same coverage as the notice rule. The page does not state a rule for cancelling a whole shift.
   - rule: min_rest_between_shifts
     params: { hours: 10 }
     source: https://www.seattle.gov/laborstandards/ordinances/secure-scheduling
@@ -32,6 +37,6 @@ rules:
 not_modelled:
   - "Covered employers are retail and food service establishments (NAICS 441-453998 and 722) with 500 or more employees worldwide; full-service restaurants also need 40 or more locations."
   - "Predictability pay for schedule changes inside 14 days (one hour of pay for added hours or moved times)."
-  - "Not yet confirmed: the pay due for cancelled or shortened shifts."
+  - "Not yet confirmed: any pay due when a whole shift is cancelled with notice (the OLS page lists only sent-home-early and on-call-not-called-in)."
   - "Access to hours (existing part-timers get first offer of added hours) and the right to decline unscheduled hours."
   - "Seattle paid sick and safe time and other city labour standards."

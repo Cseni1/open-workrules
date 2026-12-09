@@ -1,4 +1,5 @@
 # New Hampshire. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-nh
 name: New Hampshire
 parent: us
@@ -8,7 +9,11 @@ reviewed_on: null
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: NH }
 person_fields: []
-rules: []
+rules:
+  - rule: break_required
+    params: { after_hours: 5, minutes: 30, paid: false }
+    source: https://www.dol.nh.gov/resource-center/frequently-asked-questions/wages-and-work-hours-faqs
+    note: RSA 275:30-a. No more than 5 consecutive hours without a 30-minute lunch or eating period. Not required if the employee can eat while working and the employer allows it; if 30 minutes cannot be given, the time is paid.
 not_modelled:
-  - "Not yet confirmed: whether any state minimum wage above federal applies (the labour department site could not be read)."
-  - "Not yet confirmed: state meal break, overtime and minors' hours rules."
+  - "State minimum wage is 7.25, set by reference to the federal rate (New Hampshire Department of Labor, RSA 279:21), so nothing above federal applies. Overtime is time and a half over 40 hours a week (same as federal)."
+  - "Youth hour limits for 14-17 year olds (RSA 276-A, depend on school enrolment and day of the week); not modelled."

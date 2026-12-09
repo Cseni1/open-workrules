@@ -1,4 +1,5 @@
 # Los Angeles, California. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-ca-los-angeles
 name: Los Angeles
 parent: us-ca
@@ -20,8 +21,17 @@ rules:
     source: https://wagesla.lacity.gov/fair-work-week-information
     note: Fair Work Week Ordinance. Retail employers with over 300 employees globally. Schedules 14 days ahead; the city's rules require written consent to a change made inside 14 days.
 
+  - rule: min_rest_between_shifts
+    params: { hours: 10 }
+    source: https://wagesla.lacity.gov/fair-work-week-information
+    note: An employee must consent in writing to a "clopening" (a shift starting less than 10 hours after the previous one ended, across two workdays) and is paid 1.5 times the regular rate for all hours of the second shift.
+  - rule: short_notice_cancellation_pay
+    params: { notice_hours: 336, pay_percent: 50 }
+    source: https://wagesla.lacity.gov/fair-work-week-information
+    note: Predictability pay. A reduction of hours of at least 15 minutes, or an unused on-call shift, with under 14 days notice is paid at half the regular rate for the hours not worked.
+
 not_modelled:
   - "Covered employers are retail businesses (NAICS 44-45) with at least 300 employees globally (franchisees only above 15,000 sq ft). Workers must do at least two hours a week in the city."
-  - "Not yet confirmed: predictability pay amounts and the rest-between-shifts rule (10 hours was reported but not confirmed on a city page)."
+  - "Other predictability pay: 1 hour at the regular rate for added hours (over 15 minutes) or a change of date, time or location with under 14 days notice."
   - "Good-faith estimate of hours at hire, access to hours, and the right to decline schedule changes."
   - "A city proposal (August 2026) would extend the ordinance to fast food; status not checked."

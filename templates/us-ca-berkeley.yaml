@@ -1,4 +1,5 @@
 # Berkeley, California. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-ca-berkeley
 name: Berkeley
 parent: us-ca
@@ -15,6 +16,11 @@ rules:
     source: https://berkeleyca.gov/sites/default/files/2026-04/MinimumWagePublicNotice-July2026-English-ADA_0.pdf
     note: Adjusted each 1 July by the San Francisco-Oakland CPI-W. No 1 July 2027 rate is published yet.
 
+  - rule: shift_notice
+    params: { min_notice_hours: 336 }
+    source: https://berkeleyca.gov/sites/default/files/documents/Fair%20Workweek%20FAQ_Rev.08.23.24.pdf
+    note: Fair Workweek Ordinance, in effect since 12 Jan 2024. Schedules two weeks ahead; employees may decline hours added with less notice. Covers employers with 10 or more employees in Berkeley in building services, healthcare, hotels, manufacturing, retail and warehouse services, with at least 56 employees globally.
+
 not_modelled:
-  - "No city predictive scheduling law found; the state template applies."
+  - "Predictability pay for changes within 14 days: 1 hour for changes with at least 24 hours notice; for cancelled or reduced shifts with under 24 hours notice, 4 hours or the hours lost if fewer. Not modelled. Rest between shifts: not yet confirmed."
   - "City paid sick leave and living wage for city contractors."

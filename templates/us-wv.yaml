@@ -1,4 +1,5 @@
 # West Virginia. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-wv
 name: West Virginia
 parent: us
@@ -16,10 +17,10 @@ rules:
     note: Applies where an employer has 6 or more non-exempt employees at one permanent work location; otherwise federal. A training wage applies to workers 20 or younger in their first 90 days.
   - rule: break_required
     params: { after_hours: 6, minutes: 20, paid: true }
-    source: https://code.wvlegislature.gov/21-3-10A/
+    source: https://code.wvlegislature.gov/21-3-10a/
     note: A workday of 6 or more hours needs at least 20 minutes for meal breaks, which may be split. Not required if the employee already gets a lunch or break period, or may take restroom breaks and eat while working. Breaks of 20 minutes or less must be paid.
 not_modelled:
   - Tipped minimum cash wage of $2.62 an hour.
   - State overtime applies only to employers not covered by the federal FLSA, and is the same 40-hour week.
   - School-day hour limits for under-16s (3 hours a school day, 18 a school week).
-  - "Not yet confirmed: any 2027 change to the state minimum wage (none listed on the state page)."
+  - "No 2027 change to the state minimum wage is listed on the Division of Labor page, which states 8.75 for employers with 6 or more non-exempt employees at one location. The meal break rule (21-3-10a) was read from the statute text in search results; code.wvlegislature.gov loaded the wrong page in the browser."

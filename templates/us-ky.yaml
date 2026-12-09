@@ -1,4 +1,5 @@
 # Kentucky. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-ky
 name: Kentucky
 parent: us
@@ -8,8 +9,12 @@ reviewed_on: null
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: KY }
 person_fields: []
-rules: []
+rules:
+  - rule: paid_rest_breaks
+    params: { minutes: 10, per_hours: 4, min_shift_hours: 4 }
+    source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49845
+    note: KRS 337.365. A rest period of at least 10 minutes for every 4 hours worked, in addition to the lunch period, with no pay reduction. Does not apply where a collective agreement gives equal or greater rest.
 not_modelled:
   - "State minimum wage equals the federal 7.25 USD; no state overtime beyond federal."
-  - "Meal period: a reasonable off-duty period, ordinarily 30 minutes, between the 3rd and 5th hour of work; shorter periods allowed in special conditions; can be varied by agreement (KRS 337.355). Source: dol.gov state meal-break table."
-  - "Not yet confirmed: Kentucky rest break rule (KRS 337.365) and child labour hour limits; labor.ky.gov, elc.ky.gov and apps.legislature.ky.gov were not reachable on 9 Dec 2026."
+  - "Meal period: a reasonable off-duty period, ordinarily 30 minutes, between the 3rd and 5th hour of work; shorter periods allowed in special conditions; can be varied by agreement (KRS 337.355). Source: apps.legislature.ky.gov/law/statutes/statute.aspx?id=32077."
+  - "Not yet confirmed: Kentucky child labour hour limits."

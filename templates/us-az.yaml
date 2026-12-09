@@ -1,4 +1,5 @@
 # Arizona. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-az
 name: Arizona
 parent: us
@@ -17,7 +18,7 @@ rules:
   - rule: min_wage
     params: { amount: 15.65, currency: USD, min_age: 0 }
     effective_from: "2027-01-01"
-    source: https://www.azica.gov/labor-minimum-wage-info
+    source: https://www.azica.gov/sites/default/files/2026-09/2027%20THE%20FAIR%20WAGES%20AND%20HEALTHY%20FAMILIES%20ACT_1.pdf
     note: Set by the Industrial Commission of Arizona from the inflation adjustment.
 
   - rule: paid_sick_leave

@@ -1,4 +1,5 @@
 # Oklahoma. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-ok
 name: Oklahoma
 parent: us
@@ -8,8 +9,12 @@ reviewed_on: null
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: OK }
 person_fields: []
-rules: []
+rules:
+  - rule: minor_restrictions
+    params: { under_age: 16, break_after_hours: 5, break_minutes: 30 }
+    source: https://oklahoma.gov/labor/workplace-rights/child-labor/faqs---child-labor-unit.html
+    note: 14 and 15 year olds must be permitted a 30-minute rest period for five consecutive hours worked (or one cumulative hour for eight). The same page limits them to 3 hours on a school day, 18 in a school week and 8 hours on non-school days, 40 in a non-school week. Employers must document breaks for minors under 16.
 not_modelled:
   - "State minimum wage is 7.25 USD, equal to federal (since 24 Jul 2000). The state law covers employers with 10 or more full-time-equivalent employees and/or over 100,000 USD annual gross sales unless federal law covers them. Source: oklahoma.gov/labor wage and hour FAQ."
   - "No state overtime beyond federal (time and a half over 40 hours a week where federal law applies); no break requirement for workers 16 or older."
-  - "Oklahoma child labour law requires break and lunch periods for 14- and 15-year-olds. Not yet confirmed: the minutes and hours."
+  - "16 and 17 year olds: the Oklahoma Department of Labor states no restrictions on hours or times and no break or lunch requirement."

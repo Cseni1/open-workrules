@@ -1,4 +1,5 @@
 # Washington. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser). lni.wa.gov did not load in the browser (timeouts); values were read from the text its pages show in search results.
 id: us-wa
 name: Washington
 parent: us
@@ -17,8 +18,8 @@ rules:
   - rule: min_wage
     params: { amount: 17.73, currency: USD, min_age: 0 }
     effective_from: "2027-01-01"
-    source: https://www.lni.wa.gov/news-events/article/26-17
-    note: Announced by Labor and Industries on 30 September 2026.
+    source: https://www.lni.wa.gov/workers-rights/_docs/2027-minimum-wage-announcement-Accessible.pdf
+    note: "Labor and Industries announcement: 17.73 from 1 Jan 2027; 14 and 15 year olds may be paid 85% (15.07)."
 
   - rule: break_required
     params: { after_hours: 5, minutes: 30, paid: false }
@@ -28,12 +29,12 @@ rules:
   - rule: paid_rest_breaks
     params: { minutes: 10, per_hours: 4, min_shift_hours: 3 }
     source: https://www.lni.wa.gov/workers-rights/workplace-policies/rest-breaks-meal-periods-and-schedules
-    note: No more than three hours of work without a rest break.
+    note: "L&I: a paid 10-minute rest break for every 4 hours worked; no more than 3 hours of work without one."
 
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 40 }
-    source: https://www.lni.wa.gov/workers-rights/workplace-policies/rest-breaks-meal-periods-and-schedules
-    note: Usable from the 90th calendar day. At least 40 hours of unused leave carry over each year.
+    source: https://www.lni.wa.gov/workers-rights/leave/paid-sick-leave/paid-sick-leave-minimum-requirements
+    note: One hour for every 40 hours worked, for all employees including part-time, temporary and seasonal. Usable from the 90th calendar day. At least 40 hours of unused leave carry over each year.
 
 not_modelled:
   - "Not yet confirmed: Washington limits for 16-17 year olds (hours, school-day limits)."

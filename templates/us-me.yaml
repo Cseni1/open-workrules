@@ -1,4 +1,5 @@
 # Maine. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-me
 name: Maine
 parent: us
@@ -8,8 +9,18 @@ reviewed_on: null
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: ME }
 person_fields: []
-rules: []
+rules:
+  - rule: min_wage
+    params: { amount: 15.10, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://www.maine.gov/labor/news_events/article.shtml?id=13338762
+    note: Indexed each year to the Northeast CPI-W. Portland and Bangor set higher local rates.
+  - rule: min_wage
+    params: { amount: 15.70, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://www.maine.gov/labor/news_events/article.shtml?id=13362373
+    note: Announced by the Maine Department of Labor (a 4.1% CPI-W rise).
 not_modelled:
-  - "Not yet confirmed: current and 2027 state minimum wage. The statute (legislature.maine.gov, 26 MRSA 652) confirms annual indexing to the Northeast CPI-W from 1 Jan 2027, but the labour department's published rates could not be read."
+  - "Tipped service employee cash wage: 7.55 in 2026, 7.85 from 1 Jan 2027 (tips must bring pay to the full minimum)."
   - "Not yet confirmed: state overtime, break, paid leave and minors' hours rules."
-  - Local minimum wages (for example Portland) are not modelled.
+  - Local minimum wages (for example Portland, Bangor) are not modelled.

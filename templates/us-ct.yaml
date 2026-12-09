@@ -1,4 +1,5 @@
 # Connecticut. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-ct
 name: Connecticut
 parent: us
@@ -8,7 +9,22 @@ reviewed_on: null
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: CT }
 person_fields: []
-rules: []
+rules:
+  - rule: min_wage
+    params: { amount: 16.94, currency: USD, min_age: 0 }
+    effective_from: "2026-01-01"
+    source: https://portal.ct.gov/governor/news/press-releases/2025/09-2025/governor-lamont-announces-minimum-wage-will-increase
+    note: Indexed each year to the employment cost index; the Labor Commissioner announces the rate by 15 October.
+  - rule: min_wage
+    params: { amount: 17.48, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-announces-minimum-wage-will-increase
+    note: A 3.2% rise in the employment cost index.
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
+    effective_from: "2026-01-01"
+    source: https://portal.ct.gov/dol/knowledge-base/articles/wage-and-workplace-standards/paid-sick-leave
+    note: Phased in by employer size. 25 or more employees from 1 Jan 2025, 11 or more from 1 Jan 2026, and every employer with one or more employees from 1 Jan 2027. Up to 40 hours carry over. Leave can be used 120 days after hire.
 not_modelled:
-  - "Not yet confirmed: state minimum wage above federal (Connecticut sets its own rate with annual indexing; the labour department page could not be read)."
-  - "Not yet confirmed: state overtime, meal break, paid sick leave and minors' hours rules."
+  - "Minors 16 and 17: during the school week, 6 hours a day and 32 hours a week in restaurants, recreation and retail (8 hours on Friday to Sunday); 8 hours a day and 48 hours a week outside school weeks; night work limits apply (portal.ct.gov/dol, school-dependent, not modelled)."
+  - "Not yet confirmed: state overtime and meal break rules."

@@ -1,4 +1,5 @@
 # Hawaii. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-hi
 name: Hawaii
 parent: us
@@ -12,12 +13,12 @@ rules:
   - rule: min_wage
     params: { amount: 16.00, currency: USD, min_age: 0 }
     effective_from: "2026-01-01"
-    source: https://labor.hawaii.gov/wsd/
+    source: https://labor.hawaii.gov/wsd/minimum-wage/
     note: Stays at 16.00 through 31 December 2027; no increase on 1 January 2027.
   - rule: min_wage
     params: { amount: 18.00, currency: USD, min_age: 0 }
     effective_from: "2028-01-01"
-    source: https://labor.hawaii.gov/wsd/
+    source: https://labor.hawaii.gov/wsd/minimum-wage/
     note: Scheduled step in state law.
 
 not_modelled:

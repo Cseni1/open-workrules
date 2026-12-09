@@ -1,4 +1,5 @@
 # Virginia. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser). doli.virginia.gov and law.lis.virginia.gov did not load in the browser (timeouts); values were read from the text those official pages show in search results.
 id: us-va
 name: Virginia
 parent: us
@@ -12,15 +13,20 @@ rules:
   - rule: min_wage
     params: { amount: 12.77, currency: USD, min_age: 0 }
     effective_from: "2026-01-01"
-    source: https://doli.virginia.gov/fact-sheet-va-minimum-wage-act-101/
-    note: Does not exempt employers by size.
+    source: https://doli.virginia.gov/wp-content/uploads/2025/12/2026-Virginia-Minimum-Wage-Poster.pdf
+    note: "Department poster: 12.77 from 1 Jan 2026 (previously 12.41). Does not exempt employers by size."
   - rule: min_wage
     params: { amount: 13.75, currency: USD, min_age: 0 }
     effective_from: "2027-01-01"
     source: https://doli.virginia.gov/wp-content/uploads/2026/12/2027-Virginia-Minimum-Wage-Notice.pdf
     note: Set by 2026 legislation (HB1), which also raises the rate to $15.00 on 1 January 2028.
+  - rule: paid_sick_leave
+    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
+    effective_from: "2027-07-01"
+    source: https://doli.virginia.gov/wp-content/uploads/2026/11/Paid-Sick-Leave-101.pdf
+    note: New statewide law (Code of Virginia 40.1-33.6:2), signed 20 May 2026. Employers must give one hour for every 30 hours worked, up to 40 hours a year, carried over. The law is phased in; employer-size phases and exemptions were not read.
 not_modelled:
   - Tipped minimum cash wage of $2.13 an hour (tips must bring pay to the minimum).
   - Meal break of 30 minutes after 5 hours for minors under 16.
   - School-day hour limits for under-16s (3 hours a school day, 18 a school week).
-  - "Not yet confirmed: whether a state meal break applies to 16-17 year olds; statewide paid sick leave beyond home health workers."
+  - "Not yet confirmed: whether a state meal break applies to 16-17 year olds; employer-size phases and exemptions of the 2027 paid sick leave law."

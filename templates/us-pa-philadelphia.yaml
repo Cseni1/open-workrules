@@ -1,4 +1,5 @@
 # Philadelphia. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-pa-philadelphia
 name: Philadelphia
 parent: us-pa
@@ -17,11 +18,17 @@ rules:
   - rule: min_rest_between_shifts
     params: { hours: 9 }
     effective_from: "2020-04-01"
-    source: https://www.phila.gov/media/20200213173852/Fair-Workweek-Poster-Translations.pdf
-    note: Same covered employers. The worker may decline a shift starting under 9 hours after the last; working it needs written consent and a premium.
+    source: https://www.phila.gov/media/20231218102835/FWW-FAQ-December-2023.pdf
+    note: Same covered employers. The worker may decline a shift starting under 9 hours after the last; working it needs the employee's consent and a 40 USD payment.
+
+  - rule: short_notice_cancellation_pay
+    params: { notice_hours: 336, pay_percent: 50 }
+    source: https://www.phila.gov/media/20231218102835/FWW-FAQ-December-2023.pdf
+    note: When the employer subtracts hours from or cancels a regular or on-call shift after the 14-day notice, it pays at least one-half of the employee's rate for each scheduled hour not worked. Same covered employers.
 
 not_modelled:
   - Fair Workweek applies only to retail, hospitality and food service employers with 250 or more employees and 30 or more locations worldwide.
-  - "Not yet confirmed: premium amounts for rest-period and schedule changes, and pay for cancelled hours (sources differ; check section 9-4604)."
+  - "Predictability pay of one hour at the employee's rate when the employer adds time, or changes the date, time or location of a shift after the notice period."
+  - "Working inside the 9-hour rest period needs the employee's consent and 40 USD."
   - Right to a good faith work estimate at hire, and the duty to offer extra hours to existing employees first.
   - No general Philadelphia minimum wage above the state rate has been confirmed.

@@ -1,4 +1,5 @@
 # Colorado. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-co
 name: Colorado
 parent: us
@@ -17,23 +18,23 @@ rules:
   - rule: min_wage
     params: { amount: 15.71, currency: USD, min_age: 0 }
     effective_from: "2027-01-01"
-    source: https://cdle.colorado.gov/dlss/labor-laws-by-topic/wage-and-hour-laws-including-paid-sick-leave
+    source: https://cdle.colorado.gov/press-releases/press-release-colorado-minimum-wage-will-increase-to-1571/hour-in-2027
     note: Announced by the Colorado Department of Labor and Employment on 13 August 2026.
 
   - rule: overtime
     params: { basis: daily, after_hours: 12, multiplier: 1.5 }
-    source: https://cdle.colorado.gov/sites/cdle/files/7%20CCR%201103-1%20COMPS%20Order%20%2338%20%5Baccessible%5D.pdf
-    note: COMPS Order. Overtime after 40 hours a week, 12 hours a day or 12 consecutive hours, whichever pays more.
+    source: https://cdle.colorado.gov/sites/cdle/files/Adopted%20COMPS%20Order%20%2339%207%20CCR%201103-1%20%5Baccessible%5D.pdf
+    note: COMPS Order #39 (effective 1 Jan 2024). Overtime after 40 hours a week, 12 hours a day or 12 consecutive hours, whichever pays more.
 
   - rule: break_required
     params: { after_hours: 5, minutes: 30, paid: false }
-    source: https://cdle.colorado.gov/sites/cdle/files/7%20CCR%201103-1%20COMPS%20Order%20%2338%20%5Baccessible%5D.pdf
+    source: https://cdle.colorado.gov/sites/cdle/files/Adopted%20COMPS%20Order%20%2339%207%20CCR%201103-1%20%5Baccessible%5D.pdf
     note: Uninterrupted, duty-free meal period for shifts over 5 hours. If work makes this impractical the worker eats on duty and the time is paid.
 
   - rule: paid_rest_breaks
     params: { minutes: 10, per_hours: 4, min_shift_hours: 2 }
-    source: https://cdle.colorado.gov/sites/cdle/files/7%20CCR%201103-1%20COMPS%20Order%20%2338%20%5Baccessible%5D.pdf
-    note: 10 minutes per 4 hours "or major fractions thereof". The 2-hour threshold is the usual reading of "major fraction"; confirm on review.
+    source: https://cdle.colorado.gov/sites/cdle/files/Adopted%20COMPS%20Order%20%2339%207%20CCR%201103-1%20%5Baccessible%5D.pdf
+    note: COMPS Order #39 Rule 5.2. One 10-minute paid rest period for shifts over 2 hours and up to 6, two over 6 up to 10, three over 10 up to 14.
 
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 48 }

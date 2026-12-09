@@ -1,4 +1,5 @@
 # Oregon. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us-or
 name: Oregon
 parent: us
@@ -23,7 +24,7 @@ rules:
   - rule: paid_rest_breaks
     params: { minutes: 10, per_hours: 4, min_shift_hours: 2 }
     source: https://www.oregon.gov/boli/workers/pages/meals-and-breaks.aspx
-    note: 10 minutes for every four-hour segment or major portion of it. Threshold of 2 hours reflects BOLI's shift-length chart; confirm on review.
+    note: 10 minutes for every four-hour segment or major portion of it. BOLI's shift-length chart gives no rest break for shifts of 2 hours or less and one for 2 hours 1 minute to 5 hours 59 minutes. Minors get 15-minute rest breaks.
 
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
@@ -43,10 +44,16 @@ rules:
     source: https://www.oregon.gov/boli/workers/pages/predictive-scheduling.aspx
     note: A worker may agree or ask to work inside the 10 hours; those hours are then paid at 1.5 times. Same coverage as the notice rule.
 
+  - rule: minor_restrictions
+    params: { under_age: 18, max_weekly_hours: 44, break_after_hours: 6, break_minutes: 30 }
+    source: https://www.oregon.gov/boli/employers/Documents/WH-218.pdf
+    note: "BOLI child labor summary WH-218. 16 and 17 year olds: any hours, 44 a week at most. All minors get a 30-minute meal period when working 6 or more hours."
+
 not_modelled:
   - "Predictability pay of one hour at the regular rate when a shift is added or moved without notice."
   - "The 1.5 times premium for hours worked inside the 10-hour rest window."
   - "Predictive scheduling covers only retail, hospitality and food service employers with 500 or more employees worldwide."
-  - "Minimum wage differs by county (standard 15.55, Portland metro 16.80); the rate above is the non-urban floor. No rate for 1 July 2027 is published yet."
-  - "Daily overtime for manufacturing, and state rules for 14-17 year olds."
+  - "Minimum wage differs by county (standard 15.55, Portland metro 16.80); the rate above is the non-urban floor. The BOLI page lists rates for 1 July 2026 to 30 June 2027; the 1 July 2027 rate is not yet published."
+  - "Daily overtime for manufacturing."
+  - "14-15 year olds: 3 hours a school day, 18 a school week, 8 hours and 40 a week out of school, 7:00 to 19:00 (to 21:00 from 1 June to Labor Day); minors' rest breaks are 15 minutes (WH-218)."
   - "State paid family leave (Paid Leave Oregon)."

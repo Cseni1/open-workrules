@@ -1,5 +1,6 @@
 # United States, federal layer (Fair Labor Standards Act). States and cities add to this.
 # DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser).
 id: us
 name: United States (federal)
 parent: null
@@ -13,7 +14,7 @@ rules:
   - rule: overtime
     params: { basis: weekly, after_hours: 40, multiplier: 1.5 }
     effective_from: "1938-10-24"
-    source: https://www.dol.gov/agencies/whd/overtime
+    source: https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay
     note: Non-exempt employees only.
 
   - rule: min_wage
@@ -30,7 +31,7 @@ rules:
       no_work_from: "19:00"
       no_work_until: "07:00"
     effective_from: "1938-10-24"
-    source: https://www.dol.gov/agencies/whd/child-labor/hours
+    source: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
     note: Values shown are for non-school days/weeks. School days are limited to 3 hours and school weeks to 18 hours; from June 1 to Labor Day work may run until 21:00.
 
 not_modelled:

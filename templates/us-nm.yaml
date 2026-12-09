@@ -1,4 +1,5 @@
 # New Mexico. DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Checked against official pages on 9 Dec 2026 (browser). dws.nm.gov returned 403 to the browser, so values were read from the department's text and the statute (NMSA 50-17-3) as shown in search results.
 id: us-nm
 name: New Mexico
 parent: us
@@ -12,16 +13,16 @@ rules:
   - rule: min_wage
     params: { amount: 12.00, currency: USD, min_age: 0 }
     effective_from: "2023-01-01"
-    source: https://www.dws.state.nm.us/Labor-Relations/Resources/Minimum-Wage-Information
+    source: https://www.dws.nm.gov/Minimum-Wage-Information
     note: Not indexed to inflation. Albuquerque, Santa Fe, Las Cruces and some counties set their own rates.
 
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 64 }
-    source: https://www.dws.nm.gov/Portals/0/DM/LaborRelations/HWA_Reference_Guide_Rev_Dec_2023.pdf
+    source: https://www.dws.nm.gov/NMPaidSickLeave
     note: Healthy Workplaces Act, all private employers. Accrual is never capped; use is limited to 64 hours a year and up to 64 hours carry over.
 
 not_modelled:
   - "Tipped workers (cash wage 3.00)."
   - "Local minimum wages (Albuquerque, Santa Fe, Las Cruces, Bernalillo and Santa Fe counties)."
-  - "Not yet confirmed: a New Mexico minimum wage for 2027; no change was found."
+  - "No New Mexico minimum wage change for 2027 was found; the department states $12.00 an hour from 1 Jan 2023 and the rate is not indexed."
   - "No state meal or rest break rules and no state overtime beyond federal."
