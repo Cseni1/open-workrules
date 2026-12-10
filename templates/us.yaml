@@ -32,6 +32,11 @@ rules:
     source: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
     note: Values shown are for non-school days/weeks. School days are limited to 3 hours and school weeks to 18 hours; from June 1 to Labor Day work may run until 21:00.
 
+  - rule: tips_policy
+    params: { pass_to_workers_percent: 100, written_policy_required: false, record_years: 3 }
+    source: https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-flsa
+    note: Employers, including managers and supervisors, may not keep employees' tips (29 CFR 531.54). A compulsory service charge is not a tip under the FLSA, so it need not be passed on. No federal written policy is required (notice of a tip pool contribution may be oral or written). Payroll records, including tip records (29 CFR 516.28), are kept 3 years (https://www.ecfr.gov/current/title-29/section-516.5). Some states are stricter.
+
 not_modelled:
   - No federal meal or rest break requirement; check your state.
   - School-day hour limits for 14–15 year olds (needs a school calendar).
