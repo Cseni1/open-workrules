@@ -1,25 +1,20 @@
-# Tennessee. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
-# tn.gov pages returned 403 or empty text in the browser; Tennessee values were read from the text those official pages show in search results.
+# Tennessee. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-tn
 name: Tennessee
 parent: us
 jurisdiction: { country: US, subdivision: TN }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: TN }
 person_fields: []
 rules:
   - rule: break_required
     params: { after_hours: 6, minutes: 30, paid: false }
-    source: https://www.tn.gov/workforce/employees/labor-laws/labor-laws-redirect/wages-breaks.html
-    note: "Tennessee Code 50-2-103. Applies to employees scheduled for 6 or more consecutive hours; the break cannot be scheduled during or before the first hour of work. Tipped food and beverage workers may waive it in writing. Not applicable where the work gives ample opportunity for a meal break. Source: Tennessee Department of Labor and Workforce Development wages and breaks page."
-  - rule: minor_restrictions
-    params: { under_age: 18, break_after_hours: 6, break_minutes: 30 }
-    source: https://www.tn.gov/workforce/employees/labor-laws/labor-laws-redirect/child-labor.html
-    note: A minor must be given a 30-minute unpaid break or meal period if scheduled to work 6 consecutive hours; the break cannot come during or before the first hour of work (Tenn. Code Ann. 50-5-115).
+    source: https://www.dol.gov/agencies/whd/state/meal-breaks
+    note: Half an hour for employees scheduled to work 6 consecutive hours or more; the break cannot be scheduled during or before the first hour of work (US DOL state table).
 not_modelled:
   - "No state minimum wage; the federal rate applies. No state overtime beyond federal; no state rest break requirement."
   - "16 and 17 year olds: no limit on hours, but no work during school hours and not past 22:00 on nights before a school day (Sunday to Thursday) unless a parent signs a consent form (then to midnight on three nights). Depends on the school calendar, not modelled."
-  - "Not yet confirmed: hour limits for 14-15 year olds (the Department of Labor page was not read)."
+  - "Not confirmed from an official page on 10 Dec 2026: Tennessee break rule for minors and hour limits for 14 and 15 year olds."

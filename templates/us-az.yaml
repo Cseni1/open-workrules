@@ -1,11 +1,11 @@
-# Arizona. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# Arizona. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-az
 name: Arizona
 parent: us
 jurisdiction: { country: US, subdivision: AZ }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: AZ }
 person_fields: []
@@ -13,7 +13,7 @@ rules:
   - rule: min_wage
     params: { amount: 15.15, currency: USD, min_age: 0 }
     effective_from: "2026-01-01"
-    source: https://www.azica.gov/labor-minimum-wage-info
+    source: https://www.dol.gov/agencies/whd/minimum-wage/state
     note: Flagstaff and Tucson set higher local minimums.
   - rule: min_wage
     params: { amount: 15.65, currency: USD, min_age: 0 }

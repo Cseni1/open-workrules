@@ -1,11 +1,11 @@
-# District of Columbia. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# District of Columbia. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-dc
 name: District of Columbia
 parent: us
 jurisdiction: { country: US, subdivision: DC }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: DC }
 person_fields: []

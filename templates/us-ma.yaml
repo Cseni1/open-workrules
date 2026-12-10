@@ -1,20 +1,19 @@
-# Massachusetts. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# Massachusetts. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-ma
 name: Massachusetts
 parent: us
 jurisdiction: { country: US, subdivision: MA }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: MA }
 person_fields: []
 rules:
   - rule: min_wage
     params: { amount: 15.00, currency: USD, min_age: 0 }
-    effective_from: "2023-01-01"
-    source: https://www.mass.gov/guides/massachusetts-minimum-wage-overtime-and-payday-laws
-    note: Rate per the state guide. No change for 2027 confirmed.
+    source: https://www.dol.gov/agencies/whd/minimum-wage/state
+    note: Rate per the US DOL state minimum wage table. No change for 2027 confirmed.
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
     source: https://www.mass.gov/doc/earned-sick-time-faqs/download

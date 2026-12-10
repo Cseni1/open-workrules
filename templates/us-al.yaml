@@ -1,11 +1,11 @@
-# Alabama. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# Alabama. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-al
 name: Alabama
 parent: us
 jurisdiction: { country: US, subdivision: AL }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: AL }
 person_fields: []
@@ -13,4 +13,4 @@ rules: []
 not_modelled:
   - "No state minimum wage; the federal rate applies (US DOL state table lists none for Alabama)."
   - "No state overtime, meal or rest break rules beyond federal."
-  - "14 and 15 year olds: 3 hours on a school day, 18 hours in a school week, 8 hours and 40 hours in summer, 7 am to 7 pm (9 pm in summer), 30-minute break after 5 continuous hours (adol.alabama.gov/employers/child-labor). School-dependent, not modelled."
+  - "Not confirmed from an official page on 10 Dec 2026: Alabama child labour hour limits for 14 and 15 year olds."

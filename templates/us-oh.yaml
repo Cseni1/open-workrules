@@ -1,12 +1,12 @@
-# Ohio. Adds to the US federal template; the stricter value wins.
-# Checked against official pages on 9 Dec 2026 (browser).
-# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Ohio. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
+# Adds to the US federal template; the stricter value wins.
 id: us-oh
 name: Ohio
 parent: us
 jurisdiction: { country: US, subdivision: OH }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: OH }
 person_fields: []

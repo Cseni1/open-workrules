@@ -1,43 +1,38 @@
-# Nevada. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser). labor.nv.gov did not load in the browser (timeouts); the 12.00 rate was read from the Labor Commissioner's 2026 bulletin text as shown in search results.
+# Nevada. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-nv
 name: Nevada
 parent: us
 jurisdiction: { country: US, subdivision: NV }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: NV }
 person_fields: []
 rules:
   - rule: min_wage
     params: { amount: 12.00, currency: USD, min_age: 0 }
-    effective_from: "2024-07-01"
-    source: https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.06.29%20-%202026%20Minimum%20Wage%20Bulletin.pdf
-    note: Single rate, not indexed to inflation. The Labor Commissioner's 2026 bulletin confirms $12.00.
+    source: https://www.dol.gov/agencies/whd/minimum-wage/state
+    note: Single rate per the US DOL state table.
 
   - rule: overtime
     params: { basis: daily, after_hours: 8, multiplier: 1.5 }
-    source: https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.06.29%20Annual%20Bulletin%20-%20Daily%20Overtime.pdf
-    note: Only for workers paid less than 1.5 times the minimum wage (NRS 608.018). Not due on an agreed four-day, 10-hour schedule.
+    source: https://www.dol.gov/agencies/whd/minimum-wage/state
+    note: Applies to employees earning less than 1.5 times the state minimum wage; others get overtime after 40 hours a week (US DOL state table).
 
   - rule: break_required
     params: { after_hours: 8, minutes: 30, paid: false }
-    source: https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/Meals%20and%20Rest%20Periods.pdf
-    note: 30 uninterrupted minutes for a continuous 8 hours of work (NRS 608.019).
+    source: https://www.dol.gov/agencies/whd/state/meal-breaks
+    note: Half an hour for 8 continuous hours of work. Applies to employers of two or more employees (US DOL state table).
 
   - rule: paid_rest_breaks
     params: { minutes: 10, per_hours: 4, min_shift_hours: 3.5 }
-    source: https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/Meals%20and%20Rest%20Periods.pdf
-    note: 10 uninterrupted minutes per 4 hours "or major fraction thereof", counted as hours worked.
-
-  - rule: paid_sick_leave
-    params: { accrual_hours: 1, per_hours_worked: 52, annual_minimum_hours: 40 }
-    source: https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/24.08.19%20AO-2024-08%20-%20Paid%20Leave%20and%20CBA%20Term.pdf
-    note: Statute says 0.01923 hours per hour worked (about 1 per 52), for private employers with 50 or more employees in Nevada. Annual use may be capped at 40 hours. Usable from day 90. Temporary, seasonal and on-call staff excluded.
+    source: https://www.dol.gov/agencies/whd/state/rest-periods
+    note: Paid 10-minute rest period for each 4 hours worked or major fraction thereof; not required for employees whose total daily work time is under 3.5 hours (US DOL state table).
 
 not_modelled:
   - "Not yet confirmed: a Nevada minimum wage for 1 July 2027; none was found, and the rate is not indexed."
   - "Not yet confirmed: whether 2025 changes (S.B. 172) altered the meal and rest rules."
   - "Tipped workers are not allowed a tip credit; no separate rate applies."
   - "Minimum wage for workers under 18 and state rules for 14-17 year olds."
+  - "Not confirmed from an official page on 10 Dec 2026: Nevada paid leave accrual rate and annual limit."

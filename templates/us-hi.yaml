@@ -1,11 +1,11 @@
-# Hawaii. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# Hawaii. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-hi
 name: Hawaii
 parent: us
 jurisdiction: { country: US, subdivision: HI }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: HI }
 person_fields: []
@@ -14,7 +14,7 @@ rules:
     params: { amount: 16.00, currency: USD, min_age: 0 }
     effective_from: "2026-01-01"
     source: https://labor.hawaii.gov/wsd/minimum-wage/
-    note: Stays at 16.00 through 31 December 2027; no increase on 1 January 2027.
+    note: State rate of 16.00 an hour from 1 January 2026.
   - rule: min_wage
     params: { amount: 18.00, currency: USD, min_age: 0 }
     effective_from: "2028-01-01"

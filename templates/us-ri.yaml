@@ -1,11 +1,11 @@
-# Rhode Island. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser). dlt.ri.gov, governor.ri.gov and webserver.rilegislature.gov did not load in the browser (403 or timeouts); values were read from the text those official pages show in search results.
+# Rhode Island. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-ri
 name: Rhode Island
 parent: us
 jurisdiction: { country: US, subdivision: RI }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: RI }
 person_fields: []
@@ -22,11 +22,11 @@ rules:
     note: "Same page: \"Commencing January 1, 2027: $17.00 per hour\"."
   - rule: break_required
     params: { after_hours: 6, minutes: 20, paid: false }
-    source: https://webserver.rilegislature.gov/statutes/title28/28-3/28-3-14.HTM
+    source: https://www.dol.gov/agencies/whd/state/meal-breaks
     note: RI General Law 28-3-14. A 20-minute mealtime within a six-hour shift, not paid. Does not apply to some healthcare facility employers and other listed cases.
   - rule: break_required
     params: { after_hours: 8, minutes: 30, paid: false }
-    source: https://webserver.rilegislature.gov/statutes/title28/28-3/28-3-14.HTM
+    source: https://www.dol.gov/agencies/whd/state/meal-breaks
     note: Same law. A 30-minute mealtime within an eight-hour shift, not paid.
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 35, annual_minimum_hours: 40 }

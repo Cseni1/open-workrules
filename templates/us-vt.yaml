@@ -1,11 +1,11 @@
-# Vermont. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser). The Vermont Department of Labor site returned 403 to the browser, so the minimum wage and sick time values below were read from the department's own text as shown in search results, not from a loaded page.
+# Vermont. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-vt
 name: Vermont
 parent: us
 jurisdiction: { country: US, subdivision: VT }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: VT }
 person_fields: []
@@ -13,17 +13,7 @@ rules:
   - rule: min_wage
     params: { amount: 14.42, currency: USD, min_age: 0 }
     effective_from: "2026-01-01"
-    source: https://labor.vermont.gov/press-release/vermont-department-labor-announces-minimum-wage-increase-starting-january-2027
-    note: The Department of Labor's release says the rate rises "from $14.42 to $14.91" on 1 Jan 2027. Indexed annually (21 VSA 384).
-  - rule: min_wage
-    params: { amount: 14.91, currency: USD, min_age: 0 }
-    effective_from: "2027-01-01"
-    source: https://labor.vermont.gov/press-release/vermont-department-labor-announces-minimum-wage-increase-starting-january-2027
-    note: Increase of 0.49. Also raises the tipped minimum wage.
-  - rule: paid_sick_leave
-    params: { accrual_hours: 1, per_hours_worked: 52, annual_minimum_hours: 40 }
-    source: https://labor.vermont.gov/sites/labor/files/doc_library/Earned%20Sick%20Time%20[English]%20Poster.pdf
-    note: Earned Sick Time Act. One hour for every 52 hours worked, with use of up to 40 hours a year. Employers may require a waiting period of up to one year before use.
+    source: https://www.dol.gov/agencies/whd/minimum-wage/state
+    note: Rate per the US DOL state table. Indexed annually.
 not_modelled:
-  - Tipped minimum wage (raised with the 2027 adjustment; amount not read).
-  - "Not yet confirmed: rest break rules and minors' hours (labor.vermont.gov returned 403 on 9 Dec 2026)."
+  - "Not confirmed from an official page on 10 Dec 2026: Vermont minimum wage from 1 January 2027, earned sick time (accrual rate and annual limit), rest breaks and minors hours."

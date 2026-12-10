@@ -1,26 +1,15 @@
-# Berkeley, California. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# Berkeley, California. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-ca-berkeley
 name: Berkeley
 parent: us-ca
 jurisdiction: { country: US, subdivision: CA, city: Berkeley }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: CA }
 person_fields: []
-rules:
-  - rule: min_wage
-    params: { amount: 19.61, currency: USD, min_age: 0 }
-    effective_from: "2026-07-01"
-    source: https://berkeleyca.gov/sites/default/files/2026-04/MinimumWagePublicNotice-July2026-English-ADA_0.pdf
-    note: Adjusted each 1 July by the San Francisco-Oakland CPI-W. No 1 July 2027 rate is published yet.
-
-  - rule: shift_notice
-    params: { min_notice_hours: 336 }
-    source: https://berkeleyca.gov/sites/default/files/documents/Fair%20Workweek%20FAQ_Rev.08.23.24.pdf
-    note: Fair Workweek Ordinance, in effect since 12 Jan 2024. Schedules two weeks ahead; employees may decline hours added with less notice. Covers employers with 10 or more employees in Berkeley in building services, healthcare, hotels, manufacturing, retail and warehouse services, with at least 56 employees globally.
-
+rules: []
 not_modelled:
-  - "Predictability pay for changes within 14 days: 1 hour for changes with at least 24 hours notice; for cancelled or reduced shifts with under 24 hours notice, 4 hours or the hours lost if fewer. Not modelled. Rest between shifts: not yet confirmed."
   - "City paid sick leave and living wage for city contractors."
+  - "Not confirmed from an official page on 10 Dec 2026: Berkeley minimum wage (from 1 July 2026) and the Fair Workweek 14-day schedule notice, predictability pay and rest between shifts."

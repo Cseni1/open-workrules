@@ -1,23 +1,22 @@
-# Delaware. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# Delaware. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-de
 name: Delaware
 parent: us
 jurisdiction: { country: US, subdivision: DE }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: DE }
 person_fields: []
 rules:
   - rule: min_wage
     params: { amount: 15.00, currency: USD, min_age: 0 }
-    effective_from: "2025-01-01"
     source: https://industrialaffairs.delaware.gov/wage-hour
   - rule: break_required
     params: { after_hours: 7.5, minutes: 30, paid: false }
     source: https://delcode.delaware.gov/title19/c007/sc01/index.html
-    note: 19 Del. C. s.707. Taken after the first 2 hours and before the last 2 hours of work. Does not apply where a collective agreement or written agreement provides otherwise, or to certain school staff. Minors under 18 are also entitled to a 30-minute break after 5 consecutive hours (per the Division of Industrial Affairs).
+    note: 19 Del. C. s.707. Taken after the first 2 hours and before the last 2 hours of work. Does not apply to certain school staff or where a collective agreement provides otherwise.
 not_modelled:
   - Tipped minimum cash wage of $2.23 an hour.
   - No 2027 minimum wage change published by the state as of 9 Dec 2026.

@@ -1,13 +1,12 @@
-# South Dakota. Adds to the US federal template; the stricter value wins.
-# DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
-# dlr.sd.gov did not load in the browser (timeouts); the 2026 rate comes from its search-listed text, the 2027 rate from news.sd.gov.
+# South Dakota. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
+# Adds to the US federal template; the stricter value wins.
 id: us-sd
 name: South Dakota
 parent: us
 jurisdiction: { country: US, subdivision: SD }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: SD }
 person_fields: []
@@ -15,13 +14,13 @@ rules:
   - rule: min_wage
     params: { amount: 11.85, currency: USD, min_age: 0 }
     effective_from: "2026-01-01"
-    source: https://dlr.sd.gov/employment_laws/minimum_wage.aspx
-    note: Inflation-indexed each year (SDCL 60-11-3.2). The Department's 2027 release says it rises "from $11.85/hour".
+    source: https://www.dol.gov/agencies/whd/minimum-wage/state
+    note: Rate per the US DOL state table. Indexed annually.
   - rule: min_wage
     params: { amount: 12.30, currency: USD, min_age: 0 }
     effective_from: "2027-01-01"
     source: https://news.sd.gov/news?id=news_kb_article_view&sys_id=fcd01c761ba09710464487f5604bcb9c
-    note: Department of Labor and Regulation release of 17 Nov 2026 (non-tipped employees). The Department's 2027 poster at dlr.sd.gov/employment_laws/publications/min-wage-poster-2027-english.pdf gives the same figure.
+    note: State Department of Labor and Regulation release of 17 Nov 2026 (non-tipped employees).
 
 not_modelled:
   - "Tipped cash wage (half the minimum wage, 5.925 in 2026 and 6.15 from 1 Jan 2027)."

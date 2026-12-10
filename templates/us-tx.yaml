@@ -1,17 +1,16 @@
-# Texas. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
-# twc.texas.gov did not resolve in the browser; Texas Workforce Commission text was read from search results.
+# Texas. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-tx
 name: Texas
 parent: us
 jurisdiction: { country: US, subdivision: TX }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: TX }
 person_fields: []
 rules: []
 not_modelled:
   - "State minimum wage equals the federal 7.25 USD (US DOL state table); no state overtime beyond federal."
-  - "Child labour: the Texas Workforce Commission says 16 and 17 year olds have no restrictions on hours or times of day. Not yet confirmed: the 14-15 year old hour limits (the TWC page could not be loaded)."
   - "No state meal or rest break requirement beyond federal."
+  - "Not confirmed from an official page on 10 Dec 2026: Texas child labour hour limits."

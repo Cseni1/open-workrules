@@ -1,12 +1,12 @@
-# Chicago. Adds to the Illinois template; the stricter value wins.
-# Checked against official pages on 9 Dec 2026 (browser).
-# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Chicago. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
+# Adds to the Illinois template; the stricter value wins.
 id: us-il-chicago
 name: Chicago
 parent: us-il
 jurisdiction: { country: US, subdivision: IL, city: Chicago }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: IL }
 person_fields: []
@@ -20,11 +20,11 @@ rules:
   - rule: shift_notice
     params: { min_notice_hours: 336 }
     source: https://www.chicago.gov/city/en/depts/bacp/supp_info/fairworkweek.html
-    note: Fair Workweek Ordinance (MCC 6-110). 14 calendar days of advance schedule notice. Covers 7 industries (building services, healthcare, hotels, manufacturing, restaurants, retail, warehouse services), employers with 100+ employees globally (restaurants 250+ employees and 30+ locations), and employees earning up to $33.85 an hour or $64,945.55 a year.
+    note: Fair Workweek Ordinance (MCC 6-110). 14 days of advance schedule notice. Covers 7 industries (building services, healthcare, hotels, manufacturing, restaurants, retail, warehouse services), employers with 100+ employees globally (restaurants 250+ employees and 30+ locations), and employees earning up to $33.85 an hour or $64,945.55 a year.
   - rule: short_notice_cancellation_pay
     params: { notice_hours: 24, pay_percent: 50 }
     source: https://www.chicago.gov/content/dam/city/depts/bacp/OSL/faqfairworkweek2025finalv3.2.pdf
-    note: Cancelled shift or hours cut with less than 24 hours notice, at least 50% of the pay for the lost hours. Same coverage as the shift notice rule. The May 2026 rules update restructures this; not confirmed in force.
+    note: Cancelled shift or hours cut with less than 24 hours notice, at least 50% of the pay for the lost hours. Same coverage as the shift notice rule.
   - rule: min_rest_between_shifts
     params: { hours: 10 }
     source: https://www.chicago.gov/city/en/depts/bacp/supp_info/fairworkweek.html
@@ -32,7 +32,6 @@ rules:
 
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 35, annual_minimum_hours: 40 }
-    effective_from: "2024-07-01"
     source: https://311.chicago.gov/s/article/Paid-Leave-and-Paid-Sick-Leave-Knowledge
     note: Chicago Paid Leave and Paid Sick and Safe Leave Ordinance. For employees working 80+ hours in 120 days in Chicago. This is the sick leave bank; see not_modelled for paid leave.
 

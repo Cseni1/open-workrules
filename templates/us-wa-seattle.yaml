@@ -1,11 +1,11 @@
-# Seattle, Washington. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# Seattle, Washington. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-wa-seattle
 name: Seattle
 parent: us-wa
 jurisdiction: { country: US, subdivision: WA, city: Seattle }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: WA }
 person_fields: []

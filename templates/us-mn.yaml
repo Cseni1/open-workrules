@@ -1,12 +1,12 @@
-# Minnesota. Adds to the US federal template; the stricter value wins.
-# Checked against official pages on 9 Dec 2026 (browser).
-# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Minnesota. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
+# Adds to the US federal template; the stricter value wins.
 id: us-mn
 name: Minnesota
 parent: us
 jurisdiction: { country: US, subdivision: MN }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: MN }
 person_fields: []
@@ -45,7 +45,6 @@ rules:
 
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 48 }
-    effective_from: "2024-01-01"
     source: https://www.dli.mn.gov/sick-leave
     note: Earned Sick and Safe Time. Covers employees expected to work 80+ hours a year. Accrual builds up to 80 hours. Minneapolis, St. Paul and other cities may require more.
 

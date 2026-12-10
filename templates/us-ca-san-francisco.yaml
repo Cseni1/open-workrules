@@ -1,11 +1,11 @@
-# San Francisco, California. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# San Francisco, California. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-ca-san-francisco
 name: San Francisco
 parent: us-ca
 jurisdiction: { country: US, subdivision: CA, city: San Francisco }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: CA }
 person_fields: []

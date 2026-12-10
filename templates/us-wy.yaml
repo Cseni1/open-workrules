@@ -1,11 +1,11 @@
-# Wyoming. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# Wyoming. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-wy
 name: Wyoming
 parent: us
 jurisdiction: { country: US, subdivision: WY }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: WY }
 person_fields: []
@@ -13,4 +13,4 @@ rules: []
 not_modelled:
   - "No state minimum wage above federal: the state rate is 5.15 but employers covered by the federal law pay 7.25 (Wyoming Department of Workforce Services youth page says the state minimum wage is $5.15 per hour but most Wyoming employers must pay the federal $7.25; https://dws.wyo.gov/dws-division/labor-standards/youth-and-parents/your-rights-as-a-worker-ages-14-17/)."
   - "No state overtime, break or sick leave rules beyond federal."
-  - "Minors: the Wyoming page gives 14 and 15 year olds the federal limits (3 hours a school day, 18 in a school week, 07:00 to 19:00, to 21:00 in summer); nothing stricter found for 16 and 17 year olds."
+  - "Minors: the Wyoming Department of Workforce Services says 14 and 15 year olds generally cannot work more than 3 hours on a school day or 18 hours in a school week. Not confirmed from an official page on 10 Dec 2026: any stricter limit for 16 and 17 year olds."

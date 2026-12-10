@@ -1,11 +1,11 @@
-# New York. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# New York. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-ny
 name: New York
 parent: us
 jurisdiction: { country: US, subdivision: NY }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: NY }
 person_fields: []
@@ -23,7 +23,7 @@ rules:
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
     source: https://www.ny.gov/programs/new-york-paid-sick-leave
-    note: Up to 40 hours a year for employers with 5 to 99 employees; 56 hours for 100 or more. Paid except at employers with 4 or fewer employees and net income of 1 million or less.
+    note: Up to 40 hours a year for employers with 5 to 99 employees; 56 hours for 100 or more. Employers with 4 or fewer employees provide 40 hours unpaid, or paid if net income is above 1 million. The lower figure is shown.
 not_modelled:
   - "Higher minimum wage in New York City, Nassau, Suffolk and Westchester: 17.00 in 2026 and 17.00 from 1 Jan 2027 (labour department). Only the New York City template carries it; Long Island and Westchester employers must set it as their own rule."
   - Tipped and other minimum wage orders, and home care aide rate (19.00 rest of state, 20.00 downstate from 1 Jan 2027).

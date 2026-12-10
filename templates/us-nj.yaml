@@ -1,11 +1,11 @@
-# New Jersey. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# New Jersey. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-nj
 name: New Jersey
 parent: us
 jurisdiction: { country: US, subdivision: NJ }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: NJ }
 person_fields: []
@@ -13,8 +13,8 @@ rules:
   - rule: min_wage
     params: { amount: 15.92, currency: USD, min_age: 0 }
     effective_from: "2026-01-01"
-    source: https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml
-    note: Derived from the official 2027 release, which says 2027 is 0.56 above the current rate (16.48 less 0.56). Most employees.
+    source: https://www.dol.gov/agencies/whd/minimum-wage/state
+    note: Rate per the US DOL state table (also 0.56 below the 2027 rate in the state announcement). Most employees.
   - rule: min_wage
     params: { amount: 16.48, currency: USD, min_age: 0 }
     effective_from: "2027-01-01"
@@ -23,7 +23,7 @@ rules:
   - rule: paid_sick_leave
     params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
     source: https://www.nj.gov/labor/worker-protections/earnedsick/
-    note: Earned Sick Leave Law. All employers; full-time, part-time and temporary employees earn 1 hour for every 30 worked, up to 40 hours a year.
+    note: Earned Sick Leave Law. Employers of all sizes; full-time, part-time and temporary employees earn 1 hour for every 30 worked, up to 40 hours a year.
 not_modelled:
   - "Lower rates for seasonal and small employers (fewer than six employees; 16.25 from 1 Jan 2027), agricultural workers (15.00) and long-term care direct care staff (19.48)."
   - "Tipped cash wage (6.61 from 1 Jan 2027) and tip credit."

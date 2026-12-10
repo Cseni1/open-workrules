@@ -1,12 +1,12 @@
-# Michigan. Adds to the US federal template; the stricter value wins.
-# Checked against official pages on 9 Dec 2026 (browser).
-# DRAFT: written from public sources, not yet reviewed. Not legal advice.
+# Michigan. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
+# Adds to the US federal template; the stricter value wins.
 id: us-mi
 name: Michigan
 parent: us
 jurisdiction: { country: US, subdivision: MI }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: MI }
 person_fields: []
@@ -31,13 +31,7 @@ rules:
     source: https://www.michigan.gov/leo/news/2026/12/03/michigan-minimum-wage-set-to-increase-on-jan-2027
     note: 85% rate for 16–17 year olds.
 
-  - rule: paid_sick_leave
-    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 40 }
-    effective_from: "2025-02-21"
-    source: https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/paid-medical-leave-act/frequently-asked-questions--faqs
-    note: Earned Sick Time Act. Employers with more than 10 employees must allow 72 hours a year; small businesses 40 hours. The 40 shown is the lower figure; the size cut-off wording differs between state documents.
-
 not_modelled:
   - Tipped wage ($6.30 cash wage from 1 Jan 2027, provided tips reach the minimum) and the $4.25 training wage for under-20s in their first 90 days.
-  - Sick leave limit of 72 hours a year for employers with more than 10 employees (template shows the 40-hour small business figure).
   - "No state meal or rest break or daily overtime requirement confirmed. Not yet confirmed: Michigan minor hour limits beyond federal."
+  - "Not confirmed from an official page on 10 Dec 2026: Michigan earned sick time (accrual rate, annual limits by employer size)."

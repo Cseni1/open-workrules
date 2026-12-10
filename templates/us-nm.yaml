@@ -1,28 +1,24 @@
-# New Mexico. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser). dws.nm.gov returned 403 to the browser, so values were read from the department's text and the statute (NMSA 50-17-3) as shown in search results.
+# New Mexico. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-nm
 name: New Mexico
 parent: us
 jurisdiction: { country: US, subdivision: NM }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: NM }
 person_fields: []
 rules:
   - rule: min_wage
     params: { amount: 12.00, currency: USD, min_age: 0 }
-    effective_from: "2023-01-01"
-    source: https://www.dws.nm.gov/Minimum-Wage-Information
-    note: Not indexed to inflation. Albuquerque, Santa Fe, Las Cruces and some counties set their own rates.
+    source: https://www.dol.gov/agencies/whd/minimum-wage/state
+    note: Rate per the US DOL state table; not indexed to inflation.
 
-  - rule: paid_sick_leave
-    params: { accrual_hours: 1, per_hours_worked: 30, annual_minimum_hours: 64 }
-    source: https://www.dws.nm.gov/NMPaidSickLeave
-    note: Healthy Workplaces Act, all private employers. Accrual is never capped; use is limited to 64 hours a year and up to 64 hours carry over.
 
 not_modelled:
   - "Tipped workers (cash wage 3.00)."
   - "Local minimum wages (Albuquerque, Santa Fe, Las Cruces, Bernalillo and Santa Fe counties)."
   - "No New Mexico minimum wage change for 2027 was found; the department states $12.00 an hour from 1 Jan 2023 and the rate is not indexed."
   - "No state meal or rest break rules and no state overtime beyond federal."
+  - "Not confirmed from an official page on 10 Dec 2026: New Mexico paid sick leave (accrual rate and annual use limit)."

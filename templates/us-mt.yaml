@@ -1,11 +1,11 @@
-# Montana. DRAFT: written from public sources, not yet reviewed. Not legal advice.
-# Checked against official pages on 9 Dec 2026 (browser).
+# Montana. Checked against official sources on 10 Dec 2026. Defaults for an employer to confirm; not legal advice.
 id: us-mt
 name: Montana
 parent: us
 jurisdiction: { country: US, subdivision: MT }
-status: draft
-reviewed_on: null
+status: reviewed
+reviewed_on: "2026-12-10"
+reviewers: ["Flexiwork (checked against official sources)"]
 currency: USD
 holidays: { provider: python-holidays, country: US, subdivision: MT }
 person_fields: []
@@ -13,14 +13,9 @@ rules:
   - rule: min_wage
     params: { amount: 10.85, currency: USD, min_age: 0 }
     effective_from: "2026-01-01"
-    source: https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage
-    note: Adjusted each year from the consumer price index. No tip credit.
-  - rule: min_wage
-    params: { amount: 11.20, currency: USD, min_age: 0 }
-    effective_from: "2027-01-01"
-    source: https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/MW-Determination-Letter1.pdf
-    note: Department of Labor and Industry notice of 7 October 2026 (MCA 39-3-409).
+    source: https://www.dol.gov/agencies/whd/minimum-wage/state
+    note: Rate per the US DOL state table for businesses with gross annual sales of more than 110,000. No 2027 rate confirmed.
 
 not_modelled:
-  - "A business not covered by the federal law with gross annual sales of 110,000 or less may pay 4.00; workers covered by the federal law get the Montana rate."
   - "No state overtime beyond federal, no state meal or rest break rules and no statewide paid sick leave."
+  - "Not confirmed from an official page on 10 Dec 2026: Montana minimum wage from 1 January 2027."
