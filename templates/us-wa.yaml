@@ -15,6 +15,11 @@ rules:
     effective_from: "2026-01-01"
     source: https://www.dol.gov/agencies/whd/minimum-wage/state
     note: Seattle, SeaTac, Bellingham and other cities set higher local minimums.
+  - rule: min_wage
+    params: { amount: 17.73, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://lni.wa.gov/news-events/article/26-17
+    note: Announced by the Department of Labor and Industries on 30 September 2026. Ages 14-15 may be paid 85 percent of the adult rate.
 
   - rule: break_required
     params: { after_hours: 5, minutes: 30, paid: false }
