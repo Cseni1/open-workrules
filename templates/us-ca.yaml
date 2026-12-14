@@ -44,9 +44,14 @@ rules:
     effective_from: "2026-01-01"
     source: https://www.dol.gov/agencies/whd/minimum-wage/state
     note: Many cities (e.g. San Francisco, Los Angeles) set higher local minimums.
+  - rule: min_wage
+    params: { amount: 17.40, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://www.gov.ca.gov/2026/07/31/governor-newsom-announces-california-will-raise-statewide-minimum-wage/
+    note: Announced by the Governor on 31 July 2026.
 
 not_modelled:
   - Reporting time pay and split-shift premium.
   - Meal and rest break premium pay (1 extra hour) when a break is missed.
   - City ordinances (e.g. San Francisco predictive scheduling) — add a city template.
-  - "Not confirmed from an official page on 10 Dec 2026: California minimum wage from 1 January 2027, paid sick leave (accrual and annual limit) and the hour limits for 16 and 17 year olds."
+  - "Not confirmed from an official page on 10 Dec 2026: paid sick leave (accrual and annual limit) and the hour limits for 16 and 17 year olds."

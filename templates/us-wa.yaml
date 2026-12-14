@@ -15,6 +15,11 @@ rules:
     effective_from: "2026-01-01"
     source: https://www.dol.gov/agencies/whd/minimum-wage/state
     note: Seattle, SeaTac, Bellingham and other cities set higher local minimums.
+  - rule: min_wage
+    params: { amount: 17.73, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://lni.wa.gov/news-events/article/26-17
+    note: Announced by the Department of Labor and Industries on 30 September 2026.
 
   - rule: break_required
     params: { after_hours: 5, minutes: 30, paid: false }
@@ -31,4 +36,4 @@ not_modelled:
   - "Overtime-exempt salary threshold (multiple of the state minimum wage)."
   - "Local city minimum wages (Seattle, SeaTac, Bellingham and others) and Seattle Secure Scheduling; see the city templates."
   - "State paid family and medical leave."
-  - "Not confirmed from an official page on 10 Dec 2026: Washington minimum wage from 1 January 2027, paid sick leave (accrual, carry over), and the 85 percent rate for 14 and 15 year olds."
+  - "Not confirmed from an official page on 10 Dec 2026: paid sick leave (accrual, carry over), and the 85 percent rate for 14 and 15 year olds."
