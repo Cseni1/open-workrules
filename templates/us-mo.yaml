@@ -16,8 +16,13 @@ rules:
     effective_from: "2026-01-01"
     source: https://www.dol.gov/agencies/whd/minimum-wage/state
     note: Rate per the US DOL state minimum wage table.
+  - rule: min_wage
+    params: { amount: 15.00, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://labor.mo.gov/dls/minimum-wage
+    note: "Unchanged for 2027 per the Department of Labor and Industrial Relations, read 30 Dec 2026."
 
 not_modelled:
   - Tipped wage credit.
   - "Not yet confirmed: Missouri minor hour limits beyond federal; no state meal or rest break requirement known."
-  - "Not confirmed from an official page on 10 Dec 2026: Missouri paid sick leave position and any 2027 change to the minimum wage."
+  - "Not confirmed from an official page on 10 Dec 2026: Missouri paid sick leave position."

@@ -14,8 +14,12 @@ rules:
     params: { amount: 10.85, currency: USD, min_age: 0 }
     effective_from: "2026-01-01"
     source: https://www.dol.gov/agencies/whd/minimum-wage/state
-    note: Rate per the US DOL state table for businesses with gross annual sales of more than 110,000. No 2027 rate confirmed.
+    note: Rate per the US DOL state table for businesses with gross annual sales of more than 110,000.
+  - rule: min_wage
+    params: { amount: 11.20, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage
+    note: "Department of Labor and Industry, read 30 Dec 2026. A business not covered by the FLSA with gross annual sales of 110,000 or less may pay 4.00."
 
 not_modelled:
   - "No state overtime beyond federal, no state meal or rest break rules and no statewide paid sick leave."
-  - "Not confirmed from an official page on 10 Dec 2026: Montana minimum wage from 1 January 2027."

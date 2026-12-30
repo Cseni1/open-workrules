@@ -15,7 +15,12 @@ rules:
     effective_from: "2026-01-01"
     source: https://www.dol.gov/agencies/whd/minimum-wage/state
     note: Indexed each year to the employment cost index.
+  - rule: min_wage
+    params: { amount: 17.48, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-announces-minimum-wage-will-increase
+    note: "Governor's announcement of 5 August 2026, read 30 Dec 2026."
 not_modelled:
   - "Minors 16 and 17: during the school week, 6 hours a day and 32 hours a week in restaurants, recreation and retail (8 hours on Friday to Sunday); 8 hours a day and 48 hours a week outside school weeks; night work limits apply (portal.ct.gov/dol, school-dependent, not modelled)."
   - "Not yet confirmed: state overtime and meal break rules."
-  - "Not confirmed from an official page on 10 Dec 2026: Connecticut minimum wage from 1 January 2027; paid sick leave accrual and annual limit."
+  - "Not confirmed from an official page on 10 Dec 2026: Connecticut paid sick leave accrual and annual limit."
