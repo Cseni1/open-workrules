@@ -15,5 +15,10 @@ rules:
     effective_from: "2026-01-01"
     source: https://www.dol.gov/agencies/whd/minimum-wage/state
     note: Rate per the US DOL state table. Indexed annually.
+  - rule: min_wage
+    params: { amount: 14.91, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://labor.vermont.gov/press-release/vermont-department-labor-announces-minimum-wage-increase-starting-january-2027
+    note: "Vermont Department of Labor, 9 November 2026, read 30 Dec 2026."
 not_modelled:
-  - "Not confirmed from an official page on 10 Dec 2026: Vermont minimum wage from 1 January 2027, earned sick time (accrual rate and annual limit), rest breaks and minors hours."
+  - "Not confirmed from an official page on 10 Dec 2026: Vermont earned sick time (accrual rate and annual limit), rest breaks and minors hours."

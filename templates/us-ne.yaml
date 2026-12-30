@@ -16,8 +16,14 @@ rules:
     effective_from: "2026-01-01"
     source: https://www.dol.gov/agencies/whd/minimum-wage/state
     note: Rate per the US DOL state table for employers with 4 or more employees.
+  - rule: min_wage
+    params: { amount: 15.26, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://dol.nebraska.gov/LaborStandards
+    note: "Department of Labor, \"15.26 minimum wage effective January 1, 2027\"; indexed by Neb. Rev. Stat. 48-1203. Read 30 Dec 2026."
 
 not_modelled:
   - Tipped cash wage ($2.13).
+  - Youth minimum wage for ages 14 and 15 ($13.50, Neb. Rev. Stat. 48-1203).
   - "Not yet confirmed: Nebraska minor hour limits beyond federal; no state meal or rest break requirement known."
-  - "Not confirmed from an official page on 10 Dec 2026: Nebraska minimum wage from 1 January 2027, any youth minimum wage, and paid sick time (accrual rate and annual limits)."
+  - "Not confirmed from an official page on 10 Dec 2026: Nebraska paid sick time (accrual rate and annual limits)."

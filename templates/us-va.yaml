@@ -15,8 +15,13 @@ rules:
     effective_from: "2026-01-01"
     source: https://www.dol.gov/agencies/whd/minimum-wage/state
     note: Rate per the US DOL state table.
+  - rule: min_wage
+    params: { amount: 13.75, currency: USD, min_age: 0 }
+    effective_from: "2027-01-01"
+    source: https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.10/
+    note: "Va. Code 40.1-28.10 and the Department of Labor and Industry, read 30 Dec 2026."
 not_modelled:
   - Tipped minimum cash wage of $2.13 an hour (tips must bring pay to the minimum).
   - Meal break of 30 minutes after 5 hours for minors under 16.
   - School-day hour limits for under-16s (3 hours a school day, 18 a school week).
-  - "Not confirmed from an official page on 10 Dec 2026: Virginia minimum wage from 1 January 2027 and the statewide paid sick leave law (accrual, annual limit, start date)."
+  - "Not confirmed from an official page on 10 Dec 2026: Virginia statewide paid sick leave law (accrual, annual limit, start date)."
